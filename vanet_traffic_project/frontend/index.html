@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VANET-Based Urban Traffic Congestion Prediction System using Machine Learning - Final Year Project">
+    <title>VANET Traffic Prediction System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <span class="icon">🚦</span>
+                <span>VANET Traffic AI</span>
+            </a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="predict.html">Predict</a></li>
+                <li><a href="analysis.html">Analysis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>VANET-Based Urban Traffic<br>Congestion Prediction</h1>
+            <p class="subtitle">Leveraging Machine Learning and Vehicular Ad-hoc Network data for intelligent, real-time traffic congestion classification and prediction</p>
+            <div class="btn-group" style="justify-content: center;">
+                <a href="dashboard.html" class="btn btn-primary btn-lg">📊 View Dashboard</a>
+                <a href="predict.html" class="btn btn-secondary btn-lg">🔮 Try Prediction</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="container" style="padding: 40px 24px;">
+        <div class="card" style="max-width: 900px; margin: 0 auto;">
+            <h2 style="margin-bottom: 16px;">📝 Project Overview</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1rem;">
+                This project presents a comprehensive machine learning system for predicting urban traffic congestion 
+                levels using data from Vehicular Ad-hoc Networks (VANETs). By integrating traffic flow measurements, 
+                environmental conditions, and wireless network metrics collected from VANET-enabled vehicles, our 
+                XGBoost-based classifier achieves over 99% accuracy in categorizing road segments into four congestion 
+                states: Free-flow, Moderate, Heavy, and Gridlock. The system features a real-time prediction API, 
+                interactive dashboard, SHAP-based model explainability, and comprehensive traffic analytics — 
+                providing actionable intelligence for traffic management authorities.
+            </p>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="statRecords">134,016</div>
+                <div class="stat-label">Records Analyzed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">31</div>
+                <div class="stat-label">Engineered Features</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">4</div>
+                <div class="stat-label">Congestion Classes</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="statAccuracy">99.3%</div>
+                <div class="stat-label">Model Accuracy</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="container" style="padding: 40px 24px;">
+        <h2 style="text-align: center; margin-bottom: 24px;">🛠️ Technology Stack</h2>
+        <div class="tech-badges" style="justify-content: center;">
+            <span class="tech-badge">🐍 Python</span>
+            <span class="tech-badge">🌲 XGBoost</span>
+            <span class="tech-badge">🌿 LightGBM</span>
+            <span class="tech-badge">⚡ FastAPI</span>
+            <span class="tech-badge">📊 Chart.js</span>
+            <span class="tech-badge">📡 VANET</span>
+            <span class="tech-badge">🔬 SHAP</span>
+            <span class="tech-badge">🎯 Optuna</span>
+            <span class="tech-badge">🐳 Docker</span>
+            <span class="tech-badge">📈 scikit-learn</span>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="container" style="padding: 20px 24px 60px;">
+        <div class="charts-row" style="grid-template-columns: repeat(3, 1fr);">
+            <a href="dashboard.html" class="card" style="text-align: center; text-decoration: none; color: inherit;">
+                <div style="font-size: 2.5rem; margin-bottom: 12px;">📊</div>
+                <h3>Live Dashboard</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 8px;">Real-time analytics, KPIs, and interactive visualizations</p>
+            </a>
+            <a href="predict.html" class="card" style="text-align: center; text-decoration: none; color: inherit;">
+                <div style="font-size: 2.5rem; margin-bottom: 12px;">🔮</div>
+                <h3>Predict Congestion</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 8px;">Input traffic data and get instant ML-powered predictions</p>
+            </a>
+            <a href="analysis.html" class="card" style="text-align: center; text-decoration: none; color: inherit;">
+                <div style="font-size: 2.5rem; margin-bottom: 12px;">🔬</div>
+                <h3>Model Analysis</h3>
+                <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 8px;">Confusion matrix, ROC curves, and model comparison</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>VANET-Based Urban Traffic Congestion Prediction System — Final Year Project © 2025</p>
+        <p style="margin-top: 4px;">Built with Python, XGBoost, FastAPI & Chart.js</p>
+    </footer>
+
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            await API.init();
+            try {
+                const metrics = await API.getModelMetrics();
+                if (metrics?.data?.xgboost) {
+                    const acc = metrics.data.xgboost.accuracy;
+                    document.getElementById('statAccuracy').textContent = (acc * 100).toFixed(1) + '%';
+                }
+            } catch (e) { console.log('Using default stats'); }
+        });
+    </script>
+</body>
+</html>

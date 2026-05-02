@@ -1,0 +1,12005 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S001",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157641,
+      28.578018
+     ],
+     [
+      77.159432,
+      28.577923
+     ],
+     [
+      77.161223,
+      28.577977
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S002",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.162001,
+      28.578053
+     ],
+     [
+      77.163792,
+      28.577976
+     ],
+     [
+      77.165583,
+      28.578123
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S003",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165829,
+      28.577939
+     ],
+     [
+      77.16762,
+      28.577916
+     ],
+     [
+      77.169411,
+      28.577889
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S004",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.169992,
+      28.577797
+     ],
+     [
+      77.171783,
+      28.577823
+     ],
+     [
+      77.173573,
+      28.577824
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S005",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174245,
+      28.577867
+     ],
+     [
+      77.176035,
+      28.577762
+     ],
+     [
+      77.177826,
+      28.577923
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S006",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178382,
+      28.578077
+     ],
+     [
+      77.180173,
+      28.57797
+     ],
+     [
+      77.181964,
+      28.578049
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S007",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182328,
+      28.578132
+     ],
+     [
+      77.184118,
+      28.577987
+     ],
+     [
+      77.185909,
+      28.578059
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S008",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18653,
+      28.578092
+     ],
+     [
+      77.188321,
+      28.578182
+     ],
+     [
+      77.190112,
+      28.578148
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S009",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190774,
+      28.577981
+     ],
+     [
+      77.192565,
+      28.577984
+     ],
+     [
+      77.194356,
+      28.577959
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S010",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194722,
+      28.578086
+     ],
+     [
+      77.196513,
+      28.578139
+     ],
+     [
+      77.198304,
+      28.578151
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S011",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198581,
+      28.578041
+     ],
+     [
+      77.200372,
+      28.57796
+     ],
+     [
+      77.202163,
+      28.577992
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S012",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202751,
+      28.577817
+     ],
+     [
+      77.204542,
+      28.577721
+     ],
+     [
+      77.206332,
+      28.577745
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S013",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206898,
+      28.578016
+     ],
+     [
+      77.208689,
+      28.577926
+     ],
+     [
+      77.21048,
+      28.577993
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S014",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211225,
+      28.577884
+     ],
+     [
+      77.213016,
+      28.577927
+     ],
+     [
+      77.214807,
+      28.57791
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S015",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215234,
+      28.577849
+     ],
+     [
+      77.217024,
+      28.577787
+     ],
+     [
+      77.218815,
+      28.577789
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S016",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21929,
+      28.578143
+     ],
+     [
+      77.221081,
+      28.578198
+     ],
+     [
+      77.222872,
+      28.578154
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S017",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223439,
+      28.578091
+     ],
+     [
+      77.22523,
+      28.57794
+     ],
+     [
+      77.227021,
+      28.578042
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S018",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227324,
+      28.577901
+     ],
+     [
+      77.229115,
+      28.577995
+     ],
+     [
+      77.230906,
+      28.577849
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S019",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231436,
+      28.578103
+     ],
+     [
+      77.233227,
+      28.578089
+     ],
+     [
+      77.235018,
+      28.578131
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S020",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235589,
+      28.578117
+     ],
+     [
+      77.237379,
+      28.578027
+     ],
+     [
+      77.23917,
+      28.578074
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S021",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239602,
+      28.57799
+     ],
+     [
+      77.241392,
+      28.578104
+     ],
+     [
+      77.243183,
+      28.578005
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S022",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243677,
+      28.577931
+     ],
+     [
+      77.245468,
+      28.577979
+     ],
+     [
+      77.247258,
+      28.578021
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S023",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.2477,
+      28.577821
+     ],
+     [
+      77.24949,
+      28.57782
+     ],
+     [
+      77.251281,
+      28.57775
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S024",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251946,
+      28.578073
+     ],
+     [
+      77.253737,
+      28.578001
+     ],
+     [
+      77.255528,
+      28.577994
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S025",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256083,
+      28.578146
+     ],
+     [
+      77.257874,
+      28.578285
+     ],
+     [
+      77.259665,
+      28.57823
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S026",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157926,
+      28.581385
+     ],
+     [
+      77.157956,
+      28.582957
+     ],
+     [
+      77.157963,
+      28.584529
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S027",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161986,
+      28.581477
+     ],
+     [
+      77.161927,
+      28.583049
+     ],
+     [
+      77.161907,
+      28.584621
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S028",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166208,
+      28.581544
+     ],
+     [
+      77.166173,
+      28.583116
+     ],
+     [
+      77.166285,
+      28.584688
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S029",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.169983,
+      28.581561
+     ],
+     [
+      77.170139,
+      28.583133
+     ],
+     [
+      77.170068,
+      28.584705
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S030",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174265,
+      28.581488
+     ],
+     [
+      77.17417,
+      28.58306
+     ],
+     [
+      77.174287,
+      28.584632
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S031",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178317,
+      28.581655
+     ],
+     [
+      77.178355,
+      28.583227
+     ],
+     [
+      77.178374,
+      28.584799
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S032",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182323,
+      28.581381
+     ],
+     [
+      77.182405,
+      28.582953
+     ],
+     [
+      77.182224,
+      28.584525
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S033",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186623,
+      28.581697
+     ],
+     [
+      77.186468,
+      28.583269
+     ],
+     [
+      77.186584,
+      28.584841
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S034",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190764,
+      28.581697
+     ],
+     [
+      77.190717,
+      28.583269
+     ],
+     [
+      77.190679,
+      28.584841
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S035",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194781,
+      28.581406
+     ],
+     [
+      77.194694,
+      28.582978
+     ],
+     [
+      77.194835,
+      28.58455
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S036",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198787,
+      28.581552
+     ],
+     [
+      77.198878,
+      28.583124
+     ],
+     [
+      77.198739,
+      28.584696
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S037",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202742,
+      28.581533
+     ],
+     [
+      77.202817,
+      28.583105
+     ],
+     [
+      77.20275,
+      28.584677
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S038",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206876,
+      28.581453
+     ],
+     [
+      77.206973,
+      28.583025
+     ],
+     [
+      77.206978,
+      28.584598
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S039",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211054,
+      28.581539
+     ],
+     [
+      77.21093,
+      28.583111
+     ],
+     [
+      77.210976,
+      28.584683
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S040",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215176,
+      28.581503
+     ],
+     [
+      77.215062,
+      28.583075
+     ],
+     [
+      77.215121,
+      28.584647
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S041",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219287,
+      28.581407
+     ],
+     [
+      77.219383,
+      28.582979
+     ],
+     [
+      77.219231,
+      28.584551
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S042",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.22315,
+      28.58169
+     ],
+     [
+      77.223175,
+      28.583262
+     ],
+     [
+      77.223097,
+      28.584834
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S043",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227269,
+      28.581458
+     ],
+     [
+      77.227335,
+      28.58303
+     ],
+     [
+      77.227358,
+      28.584602
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S044",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231629,
+      28.581551
+     ],
+     [
+      77.231565,
+      28.583123
+     ],
+     [
+      77.231692,
+      28.584695
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S045",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235577,
+      28.581416
+     ],
+     [
+      77.235559,
+      28.582988
+     ],
+     [
+      77.235562,
+      28.58456
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S046",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23977,
+      28.581643
+     ],
+     [
+      77.239696,
+      28.583215
+     ],
+     [
+      77.239869,
+      28.584787
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S047",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243726,
+      28.581526
+     ],
+     [
+      77.243686,
+      28.583098
+     ],
+     [
+      77.2438,
+      28.58467
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S048",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247864,
+      28.581449
+     ],
+     [
+      77.247788,
+      28.583022
+     ],
+     [
+      77.247848,
+      28.584594
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S049",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252151,
+      28.581471
+     ],
+     [
+      77.252256,
+      28.583043
+     ],
+     [
+      77.25214,
+      28.584615
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S050",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.255887,
+      28.581579
+     ],
+     [
+      77.256042,
+      28.583151
+     ],
+     [
+      77.25599,
+      28.584723
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S051",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.15801,
+      28.585323
+     ],
+     [
+      77.159801,
+      28.585264
+     ],
+     [
+      77.161592,
+      28.585385
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S052",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161812,
+      28.585149
+     ],
+     [
+      77.163602,
+      28.585021
+     ],
+     [
+      77.165393,
+      28.585131
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S053",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166221,
+      28.585111
+     ],
+     [
+      77.168011,
+      28.585166
+     ],
+     [
+      77.169802,
+      28.585068
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S054",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170084,
+      28.585138
+     ],
+     [
+      77.171874,
+      28.585312
+     ],
+     [
+      77.173665,
+      28.58522
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S055",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174298,
+      28.585174
+     ],
+     [
+      77.176088,
+      28.585088
+     ],
+     [
+      77.177879,
+      28.585112
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S056",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178334,
+      28.585322
+     ],
+     [
+      77.180125,
+      28.585393
+     ],
+     [
+      77.181915,
+      28.58533
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S057",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182429,
+      28.584995
+     ],
+     [
+      77.18422,
+      28.58509
+     ],
+     [
+      77.18601,
+      28.584995
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S058",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186676,
+      28.585031
+     ],
+     [
+      77.188467,
+      28.584909
+     ],
+     [
+      77.190258,
+      28.584956
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S059",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190653,
+      28.585188
+     ],
+     [
+      77.192443,
+      28.585062
+     ],
+     [
+      77.194234,
+      28.585141
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S060",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19457,
+      28.585294
+     ],
+     [
+      77.196361,
+      28.585335
+     ],
+     [
+      77.198152,
+      28.585311
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S061",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198801,
+      28.585125
+     ],
+     [
+      77.200592,
+      28.585244
+     ],
+     [
+      77.202383,
+      28.585129
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S062",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202949,
+      28.585048
+     ],
+     [
+      77.20474,
+      28.584996
+     ],
+     [
+      77.20653,
+      28.585001
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S063",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206872,
+      28.585216
+     ],
+     [
+      77.208662,
+      28.585267
+     ],
+     [
+      77.210453,
+      28.585183
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S064",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21103,
+      28.585
+     ],
+     [
+      77.21282,
+      28.585179
+     ],
+     [
+      77.214611,
+      28.58509
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S065",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215022,
+      28.585001
+     ],
+     [
+      77.216813,
+      28.585096
+     ],
+     [
+      77.218604,
+      28.584959
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S066",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219388,
+      28.585291
+     ],
+     [
+      77.221179,
+      28.585187
+     ],
+     [
+      77.22297,
+      28.585267
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S067",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223409,
+      28.585274
+     ],
+     [
+      77.2252,
+      28.585415
+     ],
+     [
+      77.226991,
+      28.585294
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S068",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227218,
+      28.585209
+     ],
+     [
+      77.229008,
+      28.585184
+     ],
+     [
+      77.230799,
+      28.585266
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S069",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231692,
+      28.585213
+     ],
+     [
+      77.233483,
+      28.585076
+     ],
+     [
+      77.235274,
+      28.585147
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S070",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235627,
+      28.585013
+     ],
+     [
+      77.237418,
+      28.585021
+     ],
+     [
+      77.239209,
+      28.584972
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S071",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239577,
+      28.585232
+     ],
+     [
+      77.241368,
+      28.585181
+     ],
+     [
+      77.243159,
+      28.585256
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S072",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243958,
+      28.58515
+     ],
+     [
+      77.245748,
+      28.585071
+     ],
+     [
+      77.247539,
+      28.585212
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S073",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247794,
+      28.585127
+     ],
+     [
+      77.249584,
+      28.585155
+     ],
+     [
+      77.251375,
+      28.585037
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S074",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251881,
+      28.585203
+     ],
+     [
+      77.253671,
+      28.585239
+     ],
+     [
+      77.255462,
+      28.585247
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S075",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.255871,
+      28.585128
+     ],
+     [
+      77.257661,
+      28.585193
+     ],
+     [
+      77.259452,
+      28.585052
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S076",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157854,
+      28.588892
+     ],
+     [
+      77.157914,
+      28.590464
+     ],
+     [
+      77.157923,
+      28.592037
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S077",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161776,
+      28.588621
+     ],
+     [
+      77.161879,
+      28.590193
+     ],
+     [
+      77.161737,
+      28.591765
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S078",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.16617,
+      28.588854
+     ],
+     [
+      77.166121,
+      28.590426
+     ],
+     [
+      77.166251,
+      28.591998
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S079",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.169952,
+      28.588657
+     ],
+     [
+      77.170099,
+      28.590229
+     ],
+     [
+      77.17001,
+      28.591801
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S080",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174258,
+      28.588714
+     ],
+     [
+      77.174354,
+      28.590286
+     ],
+     [
+      77.174187,
+      28.591858
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S081",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178496,
+      28.588878
+     ],
+     [
+      77.178645,
+      28.59045
+     ],
+     [
+      77.17856,
+      28.592022
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S082",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182491,
+      28.588577
+     ],
+     [
+      77.182606,
+      28.590149
+     ],
+     [
+      77.182457,
+      28.591721
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S083",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186637,
+      28.588856
+     ],
+     [
+      77.186597,
+      28.590428
+     ],
+     [
+      77.1867,
+      28.592
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S084",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19042,
+      28.588851
+     ],
+     [
+      77.190569,
+      28.590423
+     ],
+     [
+      77.190497,
+      28.591995
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S085",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194804,
+      28.588648
+     ],
+     [
+      77.19474,
+      28.59022
+     ],
+     [
+      77.194795,
+      28.591792
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S086",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198656,
+      28.588853
+     ],
+     [
+      77.198513,
+      28.590425
+     ],
+     [
+      77.198558,
+      28.591998
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S087",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.203009,
+      28.588686
+     ],
+     [
+      77.202989,
+      28.590258
+     ],
+     [
+      77.203105,
+      28.59183
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S088",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206912,
+      28.588798
+     ],
+     [
+      77.206973,
+      28.59037
+     ],
+     [
+      77.207011,
+      28.591942
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S089",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.210889,
+      28.588905
+     ],
+     [
+      77.210839,
+      28.590477
+     ],
+     [
+      77.210985,
+      28.592049
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S090",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215044,
+      28.588913
+     ],
+     [
+      77.214984,
+      28.590486
+     ],
+     [
+      77.214964,
+      28.592058
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S091",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219157,
+      28.588829
+     ],
+     [
+      77.219171,
+      28.590401
+     ],
+     [
+      77.219178,
+      28.591973
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S092",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223357,
+      28.588706
+     ],
+     [
+      77.223396,
+      28.590278
+     ],
+     [
+      77.223307,
+      28.59185
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S093",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227593,
+      28.588568
+     ],
+     [
+      77.227665,
+      28.59014
+     ],
+     [
+      77.227601,
+      28.591712
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S094",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231582,
+      28.588834
+     ],
+     [
+      77.231436,
+      28.590406
+     ],
+     [
+      77.231554,
+      28.591978
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S095",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235536,
+      28.588806
+     ],
+     [
+      77.235624,
+      28.590378
+     ],
+     [
+      77.235498,
+      28.59195
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S096",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239617,
+      28.588826
+     ],
+     [
+      77.239569,
+      28.590398
+     ],
+     [
+      77.239578,
+      28.59197
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S097",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243708,
+      28.588712
+     ],
+     [
+      77.243646,
+      28.590284
+     ],
+     [
+      77.243632,
+      28.591856
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S098",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247958,
+      28.588906
+     ],
+     [
+      77.248034,
+      28.590478
+     ],
+     [
+      77.24804,
+      28.59205
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S099",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251998,
+      28.588676
+     ],
+     [
+      77.251881,
+      28.590248
+     ],
+     [
+      77.251896,
+      28.59182
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S100",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256104,
+      28.588722
+     ],
+     [
+      77.256109,
+      28.590294
+     ],
+     [
+      77.256136,
+      28.591866
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S101",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157718,
+      28.59232
+     ],
+     [
+      77.159509,
+      28.592425
+     ],
+     [
+      77.1613,
+      28.592315
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S102",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161794,
+      28.592447
+     ],
+     [
+      77.163584,
+      28.592414
+     ],
+     [
+      77.165375,
+      28.592372
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S103",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165954,
+      28.592388
+     ],
+     [
+      77.167745,
+      28.592485
+     ],
+     [
+      77.169536,
+      28.592446
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S104",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170002,
+      28.592403
+     ],
+     [
+      77.171793,
+      28.592247
+     ],
+     [
+      77.173584,
+      28.592349
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S105",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174198,
+      28.592249
+     ],
+     [
+      77.175989,
+      28.592165
+     ],
+     [
+      77.17778,
+      28.592312
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S106",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178354,
+      28.59231
+     ],
+     [
+      77.180145,
+      28.592335
+     ],
+     [
+      77.181936,
+      28.592255
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S107",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18229,
+      28.592339
+     ],
+     [
+      77.18408,
+      28.592219
+     ],
+     [
+      77.185871,
+      28.592367
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S108",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186598,
+      28.592431
+     ],
+     [
+      77.188389,
+      28.592375
+     ],
+     [
+      77.19018,
+      28.59236
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S109",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190768,
+      28.592224
+     ],
+     [
+      77.192559,
+      28.592104
+     ],
+     [
+      77.19435,
+      28.592227
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S110",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194817,
+      28.59225
+     ],
+     [
+      77.196607,
+      28.592328
+     ],
+     [
+      77.198398,
+      28.592243
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S111",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198967,
+      28.592401
+     ],
+     [
+      77.200758,
+      28.592531
+     ],
+     [
+      77.202548,
+      28.592418
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S112",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202906,
+      28.592481
+     ],
+     [
+      77.204697,
+      28.592502
+     ],
+     [
+      77.206488,
+      28.592521
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S113",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206973,
+      28.592459
+     ],
+     [
+      77.208764,
+      28.592561
+     ],
+     [
+      77.210555,
+      28.592531
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S114",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.210948,
+      28.592331
+     ],
+     [
+      77.212739,
+      28.592346
+     ],
+     [
+      77.21453,
+      28.592286
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S115",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215148,
+      28.592436
+     ],
+     [
+      77.216939,
+      28.592387
+     ],
+     [
+      77.21873,
+      28.592459
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S116",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219145,
+      28.592189
+     ],
+     [
+      77.220936,
+      28.59212
+     ],
+     [
+      77.222727,
+      28.592148
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S117",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223178,
+      28.592355
+     ],
+     [
+      77.224969,
+      28.592383
+     ],
+     [
+      77.22676,
+      28.592307
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S118",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227241,
+      28.592415
+     ],
+     [
+      77.229032,
+      28.592418
+     ],
+     [
+      77.230822,
+      28.592398
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S119",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231392,
+      28.59231
+     ],
+     [
+      77.233183,
+      28.592412
+     ],
+     [
+      77.234974,
+      28.592296
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S120",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235686,
+      28.592371
+     ],
+     [
+      77.237476,
+      28.592474
+     ],
+     [
+      77.239267,
+      28.592435
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S121",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239496,
+      28.592298
+     ],
+     [
+      77.241287,
+      28.592353
+     ],
+     [
+      77.243078,
+      28.592271
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S122",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243977,
+      28.592468
+     ],
+     [
+      77.245768,
+      28.592527
+     ],
+     [
+      77.247559,
+      28.592453
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S123",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247927,
+      28.592357
+     ],
+     [
+      77.249718,
+      28.592256
+     ],
+     [
+      77.251509,
+      28.592307
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S124",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251785,
+      28.592317
+     ],
+     [
+      77.253576,
+      28.592351
+     ],
+     [
+      77.255367,
+      28.592288
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S125",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.255934,
+      28.592306
+     ],
+     [
+      77.257725,
+      28.592203
+     ],
+     [
+      77.259516,
+      28.5923
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S126",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157642,
+      28.595978
+     ],
+     [
+      77.157651,
+      28.59755
+     ],
+     [
+      77.15762,
+      28.599122
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S127",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161987,
+      28.595764
+     ],
+     [
+      77.161938,
+      28.597336
+     ],
+     [
+      77.161913,
+      28.598908
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S128",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165972,
+      28.595772
+     ],
+     [
+      77.16589,
+      28.597344
+     ],
+     [
+      77.165913,
+      28.598916
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S129",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170066,
+      28.596028
+     ],
+     [
+      77.170193,
+      28.5976
+     ],
+     [
+      77.170117,
+      28.599172
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S130",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174037,
+      28.595845
+     ],
+     [
+      77.174,
+      28.597417
+     ],
+     [
+      77.173939,
+      28.598989
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S131",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17824,
+      28.596113
+     ],
+     [
+      77.178342,
+      28.597685
+     ],
+     [
+      77.178271,
+      28.599257
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S132",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182499,
+      28.595988
+     ],
+     [
+      77.182452,
+      28.59756
+     ],
+     [
+      77.182591,
+      28.599132
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S133",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186345,
+      28.595761
+     ],
+     [
+      77.186359,
+      28.597333
+     ],
+     [
+      77.186269,
+      28.598906
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S134",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190465,
+      28.595957
+     ],
+     [
+      77.190568,
+      28.597529
+     ],
+     [
+      77.190506,
+      28.599101
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S135",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194718,
+      28.595814
+     ],
+     [
+      77.194625,
+      28.597386
+     ],
+     [
+      77.194769,
+      28.598958
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S136",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198957,
+      28.596049
+     ],
+     [
+      77.198772,
+      28.597621
+     ],
+     [
+      77.198877,
+      28.599193
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S137",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202933,
+      28.595866
+     ],
+     [
+      77.202948,
+      28.597438
+     ],
+     [
+      77.203027,
+      28.59901
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S138",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20678,
+      28.596011
+     ],
+     [
+      77.206838,
+      28.597583
+     ],
+     [
+      77.206819,
+      28.599155
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S139",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211158,
+      28.595791
+     ],
+     [
+      77.211225,
+      28.597363
+     ],
+     [
+      77.21123,
+      28.598935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S140",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215338,
+      28.595798
+     ],
+     [
+      77.21532,
+      28.59737
+     ],
+     [
+      77.215396,
+      28.598942
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S141",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21918,
+      28.595908
+     ],
+     [
+      77.219132,
+      28.59748
+     ],
+     [
+      77.219181,
+      28.599052
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S142",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223458,
+      28.596059
+     ],
+     [
+      77.223559,
+      28.597631
+     ],
+     [
+      77.223377,
+      28.599203
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S143",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227554,
+      28.595982
+     ],
+     [
+      77.227555,
+      28.597555
+     ],
+     [
+      77.227596,
+      28.599127
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S144",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231703,
+      28.596018
+     ],
+     [
+      77.231774,
+      28.59759
+     ],
+     [
+      77.231656,
+      28.599162
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S145",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235599,
+      28.595947
+     ],
+     [
+      77.235663,
+      28.59752
+     ],
+     [
+      77.235586,
+      28.599092
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S146",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239843,
+      28.595851
+     ],
+     [
+      77.23975,
+      28.597423
+     ],
+     [
+      77.23991,
+      28.598995
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S147",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243687,
+      28.596071
+     ],
+     [
+      77.243717,
+      28.597643
+     ],
+     [
+      77.24368,
+      28.599215
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S148",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247692,
+      28.59589
+     ],
+     [
+      77.24763,
+      28.597462
+     ],
+     [
+      77.247764,
+      28.599034
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S149",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.2521,
+      28.59583
+     ],
+     [
+      77.2522,
+      28.597402
+     ],
+     [
+      77.252067,
+      28.598974
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S150",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.25598,
+      28.596006
+     ],
+     [
+      77.256067,
+      28.597578
+     ],
+     [
+      77.255879,
+      28.59915
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S151",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157926,
+      28.599378
+     ],
+     [
+      77.159716,
+      28.599447
+     ],
+     [
+      77.161507,
+      28.599376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S152",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161988,
+      28.599596
+     ],
+     [
+      77.163779,
+      28.599674
+     ],
+     [
+      77.16557,
+      28.599594
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S153",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165908,
+      28.599381
+     ],
+     [
+      77.167699,
+      28.599346
+     ],
+     [
+      77.169489,
+      28.599415
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S154",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170104,
+      28.599556
+     ],
+     [
+      77.171895,
+      28.599539
+     ],
+     [
+      77.173686,
+      28.599562
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S155",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174139,
+      28.599615
+     ],
+     [
+      77.17593,
+      28.599572
+     ],
+     [
+      77.17772,
+      28.599652
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S156",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178146,
+      28.599438
+     ],
+     [
+      77.179937,
+      28.599308
+     ],
+     [
+      77.181728,
+      28.599382
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S157",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182502,
+      28.59954
+     ],
+     [
+      77.184293,
+      28.599435
+     ],
+     [
+      77.186083,
+      28.599483
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S158",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18658,
+      28.599521
+     ],
+     [
+      77.18837,
+      28.599571
+     ],
+     [
+      77.190161,
+      28.599607
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S159",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190417,
+      28.599449
+     ],
+     [
+      77.192208,
+      28.599348
+     ],
+     [
+      77.193999,
+      28.599394
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S160",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194475,
+      28.599412
+     ],
+     [
+      77.196266,
+      28.599354
+     ],
+     [
+      77.198057,
+      28.599418
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S161",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198789,
+      28.599697
+     ],
+     [
+      77.20058,
+      28.599614
+     ],
+     [
+      77.20237,
+      28.599733
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S162",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202857,
+      28.599659
+     ],
+     [
+      77.204647,
+      28.599713
+     ],
+     [
+      77.206438,
+      28.599726
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S163",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206929,
+      28.599516
+     ],
+     [
+      77.20872,
+      28.599367
+     ],
+     [
+      77.210511,
+      28.599459
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S164",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211037,
+      28.599686
+     ],
+     [
+      77.212828,
+      28.599688
+     ],
+     [
+      77.214619,
+      28.599743
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S165",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215193,
+      28.599374
+     ],
+     [
+      77.216983,
+      28.599239
+     ],
+     [
+      77.218774,
+      28.599294
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S166",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219153,
+      28.59955
+     ],
+     [
+      77.220943,
+      28.599491
+     ],
+     [
+      77.222734,
+      28.599638
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S167",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.22337,
+      28.599622
+     ],
+     [
+      77.22516,
+      28.599574
+     ],
+     [
+      77.226951,
+      28.599674
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S168",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227399,
+      28.599535
+     ],
+     [
+      77.22919,
+      28.599627
+     ],
+     [
+      77.23098,
+      28.599525
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S169",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231433,
+      28.599703
+     ],
+     [
+      77.233223,
+      28.599744
+     ],
+     [
+      77.235014,
+      28.599725
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S170",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235789,
+      28.599613
+     ],
+     [
+      77.237579,
+      28.599509
+     ],
+     [
+      77.23937,
+      28.599561
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S171",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239558,
+      28.599585
+     ],
+     [
+      77.241349,
+      28.599441
+     ],
+     [
+      77.24314,
+      28.599526
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S172",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243772,
+      28.599348
+     ],
+     [
+      77.245562,
+      28.5993
+     ],
+     [
+      77.247353,
+      28.599365
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S173",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.24797,
+      28.599431
+     ],
+     [
+      77.24976,
+      28.599436
+     ],
+     [
+      77.251551,
+      28.599467
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S174",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252152,
+      28.599594
+     ],
+     [
+      77.253942,
+      28.599654
+     ],
+     [
+      77.255733,
+      28.599646
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S175",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256249,
+      28.599585
+     ],
+     [
+      77.25804,
+      28.59959
+     ],
+     [
+      77.25983,
+      28.599571
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S176",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.158003,
+      28.603173
+     ],
+     [
+      77.157905,
+      28.604745
+     ],
+     [
+      77.15807,
+      28.606317
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S177",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.16185,
+      28.603
+     ],
+     [
+      77.161897,
+      28.604572
+     ],
+     [
+      77.161901,
+      28.606144
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S178",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165868,
+      28.603044
+     ],
+     [
+      77.165949,
+      28.604616
+     ],
+     [
+      77.165907,
+      28.606188
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S179",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170115,
+      28.603279
+     ],
+     [
+      77.169986,
+      28.604851
+     ],
+     [
+      77.170114,
+      28.606423
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S180",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17418,
+      28.602955
+     ],
+     [
+      77.174086,
+      28.604527
+     ],
+     [
+      77.174144,
+      28.606099
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S181",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17849,
+      28.602973
+     ],
+     [
+      77.178548,
+      28.604545
+     ],
+     [
+      77.178559,
+      28.606118
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S182",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182599,
+      28.603282
+     ],
+     [
+      77.182546,
+      28.604854
+     ],
+     [
+      77.182634,
+      28.606426
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S183",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186593,
+      28.602955
+     ],
+     [
+      77.186636,
+      28.604527
+     ],
+     [
+      77.186587,
+      28.606099
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S184",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19045,
+      28.60327
+     ],
+     [
+      77.190501,
+      28.604842
+     ],
+     [
+      77.190468,
+      28.606414
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S185",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194507,
+      28.603117
+     ],
+     [
+      77.19444,
+      28.604689
+     ],
+     [
+      77.194476,
+      28.606261
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S186",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198914,
+      28.603181
+     ],
+     [
+      77.198956,
+      28.604753
+     ],
+     [
+      77.198879,
+      28.606325
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S187",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.203042,
+      28.603044
+     ],
+     [
+      77.20309,
+      28.604616
+     ],
+     [
+      77.203107,
+      28.606188
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S188",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206878,
+      28.603104
+     ],
+     [
+      77.207004,
+      28.604676
+     ],
+     [
+      77.206841,
+      28.606248
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S189",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211053,
+      28.603086
+     ],
+     [
+      77.211151,
+      28.604658
+     ],
+     [
+      77.211152,
+      28.60623
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S190",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215104,
+      28.603136
+     ],
+     [
+      77.21503,
+      28.604708
+     ],
+     [
+      77.21504,
+      28.60628
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S191",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219284,
+      28.603212
+     ],
+     [
+      77.21922,
+      28.604784
+     ],
+     [
+      77.219337,
+      28.606357
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S192",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223501,
+      28.603138
+     ],
+     [
+      77.223556,
+      28.60471
+     ],
+     [
+      77.223488,
+      28.606282
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S193",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227613,
+      28.602984
+     ],
+     [
+      77.227544,
+      28.604556
+     ],
+     [
+      77.227635,
+      28.606128
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S194",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231533,
+      28.602998
+     ],
+     [
+      77.231414,
+      28.60457
+     ],
+     [
+      77.231544,
+      28.606142
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S195",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235775,
+      28.603297
+     ],
+     [
+      77.235653,
+      28.604869
+     ],
+     [
+      77.235767,
+      28.606441
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S196",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239698,
+      28.60324
+     ],
+     [
+      77.239723,
+      28.604812
+     ],
+     [
+      77.239742,
+      28.606384
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S197",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243929,
+      28.603039
+     ],
+     [
+      77.243899,
+      28.604611
+     ],
+     [
+      77.244027,
+      28.606183
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S198",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247837,
+      28.603139
+     ],
+     [
+      77.247883,
+      28.604711
+     ],
+     [
+      77.247924,
+      28.606283
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S199",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252127,
+      28.603257
+     ],
+     [
+      77.252193,
+      28.604829
+     ],
+     [
+      77.252081,
+      28.606401
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S200",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256249,
+      28.60309
+     ],
+     [
+      77.256348,
+      28.604662
+     ],
+     [
+      77.256251,
+      28.606234
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S201",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157753,
+      28.606635
+     ],
+     [
+      77.159544,
+      28.606778
+     ],
+     [
+      77.161335,
+      28.606651
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S202",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161785,
+      28.60671
+     ],
+     [
+      77.163576,
+      28.606672
+     ],
+     [
+      77.165366,
+      28.606717
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S203",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.16604,
+      28.606732
+     ],
+     [
+      77.16783,
+      28.60668
+     ],
+     [
+      77.169621,
+      28.606724
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S204",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170196,
+      28.606602
+     ],
+     [
+      77.171987,
+      28.606536
+     ],
+     [
+      77.173777,
+      28.606615
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S205",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174021,
+      28.606813
+     ],
+     [
+      77.175812,
+      28.60689
+     ],
+     [
+      77.177603,
+      28.606856
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S206",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178255,
+      28.606825
+     ],
+     [
+      77.180045,
+      28.606927
+     ],
+     [
+      77.181836,
+      28.606855
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S207",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182393,
+      28.606886
+     ],
+     [
+      77.184183,
+      28.606845
+     ],
+     [
+      77.185974,
+      28.606803
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S208",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186639,
+      28.606746
+     ],
+     [
+      77.18843,
+      28.606763
+     ],
+     [
+      77.19022,
+      28.606813
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S209",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190563,
+      28.606723
+     ],
+     [
+      77.192354,
+      28.606719
+     ],
+     [
+      77.194145,
+      28.606763
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S210",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194532,
+      28.606769
+     ],
+     [
+      77.196323,
+      28.606893
+     ],
+     [
+      77.198114,
+      28.606764
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S211",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198846,
+      28.606656
+     ],
+     [
+      77.200637,
+      28.606764
+     ],
+     [
+      77.202428,
+      28.606682
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S212",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.203007,
+      28.60684
+     ],
+     [
+      77.204798,
+      28.60678
+     ],
+     [
+      77.206589,
+      28.606819
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S213",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20706,
+      28.606792
+     ],
+     [
+      77.20885,
+      28.6067
+     ],
+     [
+      77.210641,
+      28.606859
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S214",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.2111,
+      28.606558
+     ],
+     [
+      77.212891,
+      28.60673
+     ],
+     [
+      77.214682,
+      28.606634
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S215",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215113,
+      28.606802
+     ],
+     [
+      77.216903,
+      28.606802
+     ],
+     [
+      77.218694,
+      28.60673
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S216",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21921,
+      28.606847
+     ],
+     [
+      77.221001,
+      28.606974
+     ],
+     [
+      77.222791,
+      28.606882
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S217",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223447,
+      28.60655
+     ],
+     [
+      77.225238,
+      28.606498
+     ],
+     [
+      77.227029,
+      28.606513
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S218",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227432,
+      28.606586
+     ],
+     [
+      77.229223,
+      28.606671
+     ],
+     [
+      77.231013,
+      28.606598
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S219",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23134,
+      28.606595
+     ],
+     [
+      77.233131,
+      28.606661
+     ],
+     [
+      77.234922,
+      28.606662
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S220",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235774,
+      28.60662
+     ],
+     [
+      77.237565,
+      28.606578
+     ],
+     [
+      77.239356,
+      28.606556
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S221",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239599,
+      28.606625
+     ],
+     [
+      77.241389,
+      28.606663
+     ],
+     [
+      77.24318,
+      28.606537
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S222",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243865,
+      28.606858
+     ],
+     [
+      77.245655,
+      28.606811
+     ],
+     [
+      77.247446,
+      28.606796
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S223",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247921,
+      28.606658
+     ],
+     [
+      77.249712,
+      28.60665
+     ],
+     [
+      77.251502,
+      28.606683
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S224",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252119,
+      28.606624
+     ],
+     [
+      77.25391,
+      28.606566
+     ],
+     [
+      77.255701,
+      28.60657
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S225",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.255964,
+      28.606707
+     ],
+     [
+      77.257754,
+      28.606734
+     ],
+     [
+      77.259545,
+      28.60672
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S226",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157752,
+      28.610484
+     ],
+     [
+      77.157849,
+      28.612056
+     ],
+     [
+      77.15785,
+      28.613628
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S227",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161956,
+      28.610226
+     ],
+     [
+      77.16205,
+      28.611798
+     ],
+     [
+      77.161994,
+      28.61337
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S228",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166065,
+      28.610145
+     ],
+     [
+      77.166189,
+      28.611717
+     ],
+     [
+      77.166065,
+      28.613289
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S229",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170237,
+      28.61023
+     ],
+     [
+      77.170203,
+      28.611802
+     ],
+     [
+      77.170259,
+      28.613374
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S230",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174258,
+      28.610356
+     ],
+     [
+      77.174344,
+      28.611928
+     ],
+     [
+      77.174294,
+      28.6135
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S231",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17844,
+      28.610364
+     ],
+     [
+      77.178577,
+      28.611936
+     ],
+     [
+      77.178466,
+      28.613508
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S232",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182316,
+      28.610359
+     ],
+     [
+      77.182335,
+      28.611931
+     ],
+     [
+      77.182304,
+      28.613503
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S233",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18632,
+      28.61039
+     ],
+     [
+      77.186375,
+      28.611962
+     ],
+     [
+      77.186278,
+      28.613534
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S234",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19043,
+      28.61019
+     ],
+     [
+      77.190579,
+      28.611762
+     ],
+     [
+      77.190438,
+      28.613334
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S235",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194843,
+      28.610318
+     ],
+     [
+      77.194802,
+      28.61189
+     ],
+     [
+      77.194911,
+      28.613462
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S236",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19876,
+      28.610423
+     ],
+     [
+      77.198867,
+      28.611995
+     ],
+     [
+      77.198822,
+      28.613568
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S237",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202703,
+      28.610249
+     ],
+     [
+      77.20264,
+      28.611821
+     ],
+     [
+      77.202797,
+      28.613393
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S238",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.207101,
+      28.610474
+     ],
+     [
+      77.207271,
+      28.612046
+     ],
+     [
+      77.207147,
+      28.613618
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S239",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211171,
+      28.610475
+     ],
+     [
+      77.211247,
+      28.612047
+     ],
+     [
+      77.211144,
+      28.613619
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S240",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215155,
+      28.610132
+     ],
+     [
+      77.215203,
+      28.611704
+     ],
+     [
+      77.215145,
+      28.613276
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S241",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219267,
+      28.610369
+     ],
+     [
+      77.219436,
+      28.611941
+     ],
+     [
+      77.219333,
+      28.613513
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S242",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223217,
+      28.610166
+     ],
+     [
+      77.223286,
+      28.611738
+     ],
+     [
+      77.22312,
+      28.61331
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S243",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227589,
+      28.610329
+     ],
+     [
+      77.227427,
+      28.611901
+     ],
+     [
+      77.227532,
+      28.613473
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S244",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23168,
+      28.610423
+     ],
+     [
+      77.231632,
+      28.611995
+     ],
+     [
+      77.231639,
+      28.613567
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S245",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235788,
+      28.610177
+     ],
+     [
+      77.235766,
+      28.611749
+     ],
+     [
+      77.235748,
+      28.613321
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S246",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239857,
+      28.610162
+     ],
+     [
+      77.239806,
+      28.611734
+     ],
+     [
+      77.239783,
+      28.613306
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S247",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243891,
+      28.610368
+     ],
+     [
+      77.243912,
+      28.61194
+     ],
+     [
+      77.243983,
+      28.613512
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S248",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247744,
+      28.610394
+     ],
+     [
+      77.247612,
+      28.611966
+     ],
+     [
+      77.247726,
+      28.613538
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S249",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251941,
+      28.610303
+     ],
+     [
+      77.251843,
+      28.611875
+     ],
+     [
+      77.252033,
+      28.613447
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S250",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256048,
+      28.61026
+     ],
+     [
+      77.256203,
+      28.611832
+     ],
+     [
+      77.25614,
+      28.613404
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S251",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157912,
+      28.613756
+     ],
+     [
+      77.159702,
+      28.613889
+     ],
+     [
+      77.161493,
+      28.613764
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S252",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161887,
+      28.613849
+     ],
+     [
+      77.163678,
+      28.61372
+     ],
+     [
+      77.165469,
+      28.613793
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S253",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166003,
+      28.614025
+     ],
+     [
+      77.167794,
+      28.614078
+     ],
+     [
+      77.169585,
+      28.614054
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S254",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.169919,
+      28.613935
+     ],
+     [
+      77.17171,
+      28.613892
+     ],
+     [
+      77.173501,
+      28.613986
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S255",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174235,
+      28.613766
+     ],
+     [
+      77.176025,
+      28.613798
+     ],
+     [
+      77.177816,
+      28.613688
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S256",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178185,
+      28.613795
+     ],
+     [
+      77.179976,
+      28.613782
+     ],
+     [
+      77.181767,
+      28.613861
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S257",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182558,
+      28.613773
+     ],
+     [
+      77.184349,
+      28.613825
+     ],
+     [
+      77.18614,
+      28.613684
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S258",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186336,
+      28.613772
+     ],
+     [
+      77.188127,
+      28.613662
+     ],
+     [
+      77.189918,
+      28.613728
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S259",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190387,
+      28.613958
+     ],
+     [
+      77.192177,
+      28.613992
+     ],
+     [
+      77.193968,
+      28.613871
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S260",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194602,
+      28.613806
+     ],
+     [
+      77.196393,
+      28.613656
+     ],
+     [
+      77.198183,
+      28.613747
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S261",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198778,
+      28.613987
+     ],
+     [
+      77.200569,
+      28.614003
+     ],
+     [
+      77.202359,
+      28.614031
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S262",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202866,
+      28.614
+     ],
+     [
+      77.204656,
+      28.613966
+     ],
+     [
+      77.206447,
+      28.61393
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S263",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206767,
+      28.61406
+     ],
+     [
+      77.208557,
+      28.614184
+     ],
+     [
+      77.210348,
+      28.614111
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S264",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211029,
+      28.613908
+     ],
+     [
+      77.21282,
+      28.613831
+     ],
+     [
+      77.214611,
+      28.613991
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S265",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215099,
+      28.613892
+     ],
+     [
+      77.21689,
+      28.613907
+     ],
+     [
+      77.218681,
+      28.613926
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S266",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219058,
+      28.614047
+     ],
+     [
+      77.220849,
+      28.614039
+     ],
+     [
+      77.22264,
+      28.613972
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S267",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223234,
+      28.613744
+     ],
+     [
+      77.225025,
+      28.613769
+     ],
+     [
+      77.226815,
+      28.613768
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S268",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227622,
+      28.613837
+     ],
+     [
+      77.229412,
+      28.613827
+     ],
+     [
+      77.231203,
+      28.613843
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S269",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231348,
+      28.613938
+     ],
+     [
+      77.233139,
+      28.614051
+     ],
+     [
+      77.23493,
+      28.613974
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S270",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235716,
+      28.613954
+     ],
+     [
+      77.237506,
+      28.613897
+     ],
+     [
+      77.239297,
+      28.613994
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S271",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239588,
+      28.613883
+     ],
+     [
+      77.241378,
+      28.613856
+     ],
+     [
+      77.243169,
+      28.613854
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S272",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243626,
+      28.61387
+     ],
+     [
+      77.245417,
+      28.613908
+     ],
+     [
+      77.247208,
+      28.613857
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S273",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247743,
+      28.613855
+     ],
+     [
+      77.249534,
+      28.613776
+     ],
+     [
+      77.251324,
+      28.613931
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S274",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251812,
+      28.614019
+     ],
+     [
+      77.253602,
+      28.614047
+     ],
+     [
+      77.255393,
+      28.613947
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S275",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256094,
+      28.614012
+     ],
+     [
+      77.257885,
+      28.614036
+     ],
+     [
+      77.259676,
+      28.614028
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S276",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157681,
+      28.617432
+     ],
+     [
+      77.157717,
+      28.619004
+     ],
+     [
+      77.157651,
+      28.620576
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S277",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.162079,
+      28.617583
+     ],
+     [
+      77.162246,
+      28.619155
+     ],
+     [
+      77.162125,
+      28.620727
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S278",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165961,
+      28.617529
+     ],
+     [
+      77.165881,
+      28.619101
+     ],
+     [
+      77.165977,
+      28.620673
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S279",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170002,
+      28.61755
+     ],
+     [
+      77.170068,
+      28.619122
+     ],
+     [
+      77.169922,
+      28.620694
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S280",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174316,
+      28.617446
+     ],
+     [
+      77.174418,
+      28.619018
+     ],
+     [
+      77.174331,
+      28.62059
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S281",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178496,
+      28.617617
+     ],
+     [
+      77.178563,
+      28.619189
+     ],
+     [
+      77.178561,
+      28.620761
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S282",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182201,
+      28.617545
+     ],
+     [
+      77.182346,
+      28.619117
+     ],
+     [
+      77.182288,
+      28.620689
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S283",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186357,
+      28.61741
+     ],
+     [
+      77.186319,
+      28.618982
+     ],
+     [
+      77.186398,
+      28.620554
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S284",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190379,
+      28.617436
+     ],
+     [
+      77.190437,
+      28.619008
+     ],
+     [
+      77.190454,
+      28.62058
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S285",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194527,
+      28.617458
+     ],
+     [
+      77.194397,
+      28.61903
+     ],
+     [
+      77.194555,
+      28.620602
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S286",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198651,
+      28.617582
+     ],
+     [
+      77.198593,
+      28.619154
+     ],
+     [
+      77.198634,
+      28.620726
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S287",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202951,
+      28.617447
+     ],
+     [
+      77.203,
+      28.619019
+     ],
+     [
+      77.203008,
+      28.620591
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S288",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20677,
+      28.617344
+     ],
+     [
+      77.206771,
+      28.618916
+     ],
+     [
+      77.2067,
+      28.620488
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S289",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.210953,
+      28.617556
+     ],
+     [
+      77.210965,
+      28.619128
+     ],
+     [
+      77.210986,
+      28.6207
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S290",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215047,
+      28.617472
+     ],
+     [
+      77.214954,
+      28.619044
+     ],
+     [
+      77.215099,
+      28.620617
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S291",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219144,
+      28.617468
+     ],
+     [
+      77.219158,
+      28.61904
+     ],
+     [
+      77.219181,
+      28.620612
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S292",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.22314,
+      28.617553
+     ],
+     [
+      77.22316,
+      28.619125
+     ],
+     [
+      77.223119,
+      28.620697
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S293",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227338,
+      28.617316
+     ],
+     [
+      77.227197,
+      28.618888
+     ],
+     [
+      77.227279,
+      28.62046
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S294",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231442,
+      28.617405
+     ],
+     [
+      77.231467,
+      28.618977
+     ],
+     [
+      77.231341,
+      28.620549
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S295",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235556,
+      28.617377
+     ],
+     [
+      77.235577,
+      28.618949
+     ],
+     [
+      77.235598,
+      28.620521
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S296",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239824,
+      28.617613
+     ],
+     [
+      77.239891,
+      28.619185
+     ],
+     [
+      77.239736,
+      28.620757
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S297",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243595,
+      28.617329
+     ],
+     [
+      77.243749,
+      28.618901
+     ],
+     [
+      77.243681,
+      28.620473
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S298",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247915,
+      28.61752
+     ],
+     [
+      77.247911,
+      28.619093
+     ],
+     [
+      77.247958,
+      28.620665
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S299",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251782,
+      28.617355
+     ],
+     [
+      77.251857,
+      28.618927
+     ],
+     [
+      77.251746,
+      28.620499
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S300",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256207,
+      28.617536
+     ],
+     [
+      77.256124,
+      28.619108
+     ],
+     [
+      77.256293,
+      28.62068
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S301",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157731,
+      28.62121
+     ],
+     [
+      77.159521,
+      28.621225
+     ],
+     [
+      77.161312,
+      28.621226
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S302",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161851,
+      28.621049
+     ],
+     [
+      77.163642,
+      28.62099
+     ],
+     [
+      77.165433,
+      28.62102
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S303",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166026,
+      28.620967
+     ],
+     [
+      77.167817,
+      28.620935
+     ],
+     [
+      77.169608,
+      28.620898
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S304",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170053,
+      28.621232
+     ],
+     [
+      77.171844,
+      28.621339
+     ],
+     [
+      77.173635,
+      28.621273
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S305",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.1741,
+      28.6212
+     ],
+     [
+      77.175891,
+      28.621086
+     ],
+     [
+      77.177682,
+      28.621136
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S306",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178408,
+      28.621123
+     ],
+     [
+      77.180199,
+      28.62105
+     ],
+     [
+      77.181989,
+      28.621151
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S307",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182392,
+      28.621185
+     ],
+     [
+      77.184183,
+      28.621277
+     ],
+     [
+      77.185974,
+      28.62123
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S308",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186661,
+      28.621068
+     ],
+     [
+      77.188452,
+      28.62111
+     ],
+     [
+      77.190243,
+      28.62108
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S309",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19073,
+      28.621131
+     ],
+     [
+      77.192521,
+      28.621049
+     ],
+     [
+      77.194311,
+      28.621154
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S310",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19465,
+      28.620931
+     ],
+     [
+      77.196441,
+      28.620853
+     ],
+     [
+      77.198232,
+      28.620896
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S311",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19877,
+      28.620927
+     ],
+     [
+      77.200561,
+      28.620897
+     ],
+     [
+      77.202352,
+      28.620893
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S312",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202996,
+      28.620927
+     ],
+     [
+      77.204787,
+      28.620987
+     ],
+     [
+      77.206578,
+      28.620851
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S313",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.207,
+      28.621214
+     ],
+     [
+      77.208791,
+      28.621205
+     ],
+     [
+      77.210582,
+      28.621215
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S314",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211166,
+      28.621106
+     ],
+     [
+      77.212957,
+      28.621128
+     ],
+     [
+      77.214748,
+      28.621177
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S315",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215202,
+      28.621198
+     ],
+     [
+      77.216993,
+      28.621175
+     ],
+     [
+      77.218783,
+      28.621166
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S316",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219054,
+      28.620961
+     ],
+     [
+      77.220844,
+      28.621033
+     ],
+     [
+      77.222635,
+      28.62089
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S317",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223414,
+      28.62103
+     ],
+     [
+      77.225205,
+      28.620942
+     ],
+     [
+      77.226995,
+      28.621031
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S318",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227394,
+      28.620996
+     ],
+     [
+      77.229184,
+      28.620997
+     ],
+     [
+      77.230975,
+      28.620985
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S319",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23146,
+      28.620964
+     ],
+     [
+      77.233251,
+      28.62092
+     ],
+     [
+      77.235042,
+      28.620925
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S320",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235646,
+      28.621028
+     ],
+     [
+      77.237436,
+      28.621094
+     ],
+     [
+      77.239227,
+      28.62108
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S321",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239533,
+      28.620931
+     ],
+     [
+      77.241323,
+      28.620888
+     ],
+     [
+      77.243114,
+      28.620963
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S322",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243856,
+      28.621167
+     ],
+     [
+      77.245647,
+      28.621304
+     ],
+     [
+      77.247437,
+      28.62124
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S323",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247919,
+      28.621027
+     ],
+     [
+      77.24971,
+      28.620954
+     ],
+     [
+      77.2515,
+      28.620962
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S324",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252059,
+      28.621255
+     ],
+     [
+      77.25385,
+      28.62127
+     ],
+     [
+      77.255641,
+      28.621235
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S325",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.255993,
+      28.621244
+     ],
+     [
+      77.257784,
+      28.621311
+     ],
+     [
+      77.259575,
+      28.621222
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S326",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157905,
+      28.624792
+     ],
+     [
+      77.158012,
+      28.626364
+     ],
+     [
+      77.157973,
+      28.627936
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S327",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.16194,
+      28.624746
+     ],
+     [
+      77.161931,
+      28.626318
+     ],
+     [
+      77.161969,
+      28.62789
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S328",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165966,
+      28.62463
+     ],
+     [
+      77.165845,
+      28.626202
+     ],
+     [
+      77.1659,
+      28.627774
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S329",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170109,
+      28.624841
+     ],
+     [
+      77.16997,
+      28.626413
+     ],
+     [
+      77.170053,
+      28.627985
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S330",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174349,
+      28.624528
+     ],
+     [
+      77.174392,
+      28.6261
+     ],
+     [
+      77.174268,
+      28.627672
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S331",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178458,
+      28.6248
+     ],
+     [
+      77.178361,
+      28.626372
+     ],
+     [
+      77.178364,
+      28.627944
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S332",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182243,
+      28.624775
+     ],
+     [
+      77.182127,
+      28.626347
+     ],
+     [
+      77.182218,
+      28.62792
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S333",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186599,
+      28.624799
+     ],
+     [
+      77.186528,
+      28.626371
+     ],
+     [
+      77.186662,
+      28.627943
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S334",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190544,
+      28.624657
+     ],
+     [
+      77.190482,
+      28.626229
+     ],
+     [
+      77.19058,
+      28.627801
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S335",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194586,
+      28.62466
+     ],
+     [
+      77.194596,
+      28.626232
+     ],
+     [
+      77.194637,
+      28.627804
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S336",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198689,
+      28.624692
+     ],
+     [
+      77.198711,
+      28.626264
+     ],
+     [
+      77.198752,
+      28.627836
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S337",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202806,
+      28.6248
+     ],
+     [
+      77.203001,
+      28.626372
+     ],
+     [
+      77.202898,
+      28.627944
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S338",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206864,
+      28.624666
+     ],
+     [
+      77.20686,
+      28.626238
+     ],
+     [
+      77.20684,
+      28.62781
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S339",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211176,
+      28.624847
+     ],
+     [
+      77.211096,
+      28.626419
+     ],
+     [
+      77.211238,
+      28.627991
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S340",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215198,
+      28.62459
+     ],
+     [
+      77.215253,
+      28.626162
+     ],
+     [
+      77.215274,
+      28.627734
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S341",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219374,
+      28.624537
+     ],
+     [
+      77.219344,
+      28.626109
+     ],
+     [
+      77.219446,
+      28.627681
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S342",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223233,
+      28.624774
+     ],
+     [
+      77.223166,
+      28.626346
+     ],
+     [
+      77.223316,
+      28.627918
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S343",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227602,
+      28.624657
+     ],
+     [
+      77.227558,
+      28.626229
+     ],
+     [
+      77.227545,
+      28.627801
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S344",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231319,
+      28.624626
+     ],
+     [
+      77.231274,
+      28.626198
+     ],
+     [
+      77.231227,
+      28.62777
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S345",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235808,
+      28.624585
+     ],
+     [
+      77.23565,
+      28.626157
+     ],
+     [
+      77.235782,
+      28.627729
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S346",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239837,
+      28.624835
+     ],
+     [
+      77.239942,
+      28.626407
+     ],
+     [
+      77.239868,
+      28.627979
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S347",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243705,
+      28.62455
+     ],
+     [
+      77.243799,
+      28.626122
+     ],
+     [
+      77.243772,
+      28.627694
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S348",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247969,
+      28.62455
+     ],
+     [
+      77.247812,
+      28.626122
+     ],
+     [
+      77.247959,
+      28.627694
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S349",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251878,
+      28.624529
+     ],
+     [
+      77.251927,
+      28.626101
+     ],
+     [
+      77.251947,
+      28.627673
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S350",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256083,
+      28.624761
+     ],
+     [
+      77.255978,
+      28.626333
+     ],
+     [
+      77.256003,
+      28.627905
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S351",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.15765,
+      28.628202
+     ],
+     [
+      77.159441,
+      28.628274
+     ],
+     [
+      77.161232,
+      28.628187
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S352",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161769,
+      28.628258
+     ],
+     [
+      77.16356,
+      28.62832
+     ],
+     [
+      77.165351,
+      28.62833
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S353",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166028,
+      28.628099
+     ],
+     [
+      77.167819,
+      28.62798
+     ],
+     [
+      77.16961,
+      28.628053
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S354",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170162,
+      28.628248
+     ],
+     [
+      77.171953,
+      28.628202
+     ],
+     [
+      77.173744,
+      28.628201
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S355",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174039,
+      28.628332
+     ],
+     [
+      77.175829,
+      28.628258
+     ],
+     [
+      77.17762,
+      28.628417
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S356",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178304,
+      28.628282
+     ],
+     [
+      77.180095,
+      28.628341
+     ],
+     [
+      77.181886,
+      28.62837
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S357",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182382,
+      28.628234
+     ],
+     [
+      77.184173,
+      28.628375
+     ],
+     [
+      77.185964,
+      28.628258
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S358",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18629,
+      28.628184
+     ],
+     [
+      77.18808,
+      28.628169
+     ],
+     [
+      77.189871,
+      28.628236
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S359",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190633,
+      28.628357
+     ],
+     [
+      77.192424,
+      28.628444
+     ],
+     [
+      77.194215,
+      28.628405
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S360",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194487,
+      28.628213
+     ],
+     [
+      77.196278,
+      28.628301
+     ],
+     [
+      77.198069,
+      28.628221
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S361",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198881,
+      28.628156
+     ],
+     [
+      77.200672,
+      28.628206
+     ],
+     [
+      77.202463,
+      28.62815
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S362",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202988,
+      28.62832
+     ],
+     [
+      77.204779,
+      28.628355
+     ],
+     [
+      77.206569,
+      28.628242
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S363",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206869,
+      28.628258
+     ],
+     [
+      77.20866,
+      28.628136
+     ],
+     [
+      77.21045,
+      28.628176
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S364",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211224,
+      28.628108
+     ],
+     [
+      77.213015,
+      28.628242
+     ],
+     [
+      77.214805,
+      28.628111
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S365",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215039,
+      28.628288
+     ],
+     [
+      77.21683,
+      28.628228
+     ],
+     [
+      77.21862,
+      28.628334
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S366",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219348,
+      28.628222
+     ],
+     [
+      77.221139,
+      28.628209
+     ],
+     [
+      77.222929,
+      28.628287
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S367",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223272,
+      28.628138
+     ],
+     [
+      77.225063,
+      28.628239
+     ],
+     [
+      77.226854,
+      28.628208
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S368",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227373,
+      28.628415
+     ],
+     [
+      77.229164,
+      28.628456
+     ],
+     [
+      77.230954,
+      28.6285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S369",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231686,
+      28.628272
+     ],
+     [
+      77.233477,
+      28.628355
+     ],
+     [
+      77.235268,
+      28.628276
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S370",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235433,
+      28.628355
+     ],
+     [
+      77.237224,
+      28.628451
+     ],
+     [
+      77.239015,
+      28.628373
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S371",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239625,
+      28.628289
+     ],
+     [
+      77.241416,
+      28.628295
+     ],
+     [
+      77.243207,
+      28.628214
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S372",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243834,
+      28.628203
+     ],
+     [
+      77.245625,
+      28.628248
+     ],
+     [
+      77.247415,
+      28.62819
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S373",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247698,
+      28.62822
+     ],
+     [
+      77.249488,
+      28.628213
+     ],
+     [
+      77.251279,
+      28.628286
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S374",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251886,
+      28.628452
+     ],
+     [
+      77.253677,
+      28.628616
+     ],
+     [
+      77.255467,
+      28.628538
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S375",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256128,
+      28.62812
+     ],
+     [
+      77.257918,
+      28.628189
+     ],
+     [
+      77.259709,
+      28.628096
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S376",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.158021,
+      28.631931
+     ],
+     [
+      77.158017,
+      28.633503
+     ],
+     [
+      77.157948,
+      28.635075
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S377",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161738,
+      28.631967
+     ],
+     [
+      77.16178,
+      28.633539
+     ],
+     [
+      77.16165,
+      28.635111
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S378",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165974,
+      28.631818
+     ],
+     [
+      77.166013,
+      28.63339
+     ],
+     [
+      77.165988,
+      28.634962
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S379",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170299,
+      28.631931
+     ],
+     [
+      77.170366,
+      28.633503
+     ],
+     [
+      77.170273,
+      28.635075
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S380",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17422,
+      28.631893
+     ],
+     [
+      77.174256,
+      28.633465
+     ],
+     [
+      77.174199,
+      28.635037
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S381",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178143,
+      28.631776
+     ],
+     [
+      77.178167,
+      28.633348
+     ],
+     [
+      77.178191,
+      28.63492
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S382",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.18242,
+      28.631826
+     ],
+     [
+      77.182322,
+      28.633398
+     ],
+     [
+      77.182371,
+      28.63497
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S383",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186691,
+      28.631847
+     ],
+     [
+      77.186797,
+      28.633419
+     ],
+     [
+      77.186647,
+      28.634991
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S384",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190426,
+      28.631863
+     ],
+     [
+      77.190448,
+      28.633435
+     ],
+     [
+      77.190499,
+      28.635007
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S385",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194651,
+      28.632009
+     ],
+     [
+      77.194665,
+      28.633582
+     ],
+     [
+      77.194567,
+      28.635154
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S386",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198693,
+      28.63199
+     ],
+     [
+      77.198544,
+      28.633562
+     ],
+     [
+      77.198662,
+      28.635134
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S387",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20302,
+      28.631881
+     ],
+     [
+      77.203121,
+      28.633453
+     ],
+     [
+      77.203092,
+      28.635025
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S388",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20701,
+      28.63202
+     ],
+     [
+      77.207043,
+      28.633592
+     ],
+     [
+      77.20707,
+      28.635164
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S389",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.210924,
+      28.63173
+     ],
+     [
+      77.210976,
+      28.633302
+     ],
+     [
+      77.21085,
+      28.634874
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S390",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215162,
+      28.631696
+     ],
+     [
+      77.215242,
+      28.633268
+     ],
+     [
+      77.215135,
+      28.63484
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S391",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219279,
+      28.631885
+     ],
+     [
+      77.219178,
+      28.633457
+     ],
+     [
+      77.219194,
+      28.635029
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S392",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223416,
+      28.632046
+     ],
+     [
+      77.223501,
+      28.633618
+     ],
+     [
+      77.223421,
+      28.63519
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S393",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227245,
+      28.631982
+     ],
+     [
+      77.227337,
+      28.633554
+     ],
+     [
+      77.227341,
+      28.635126
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S394",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231586,
+      28.631848
+     ],
+     [
+      77.231686,
+      28.63342
+     ],
+     [
+      77.231554,
+      28.634992
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S395",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235663,
+      28.631967
+     ],
+     [
+      77.235773,
+      28.633539
+     ],
+     [
+      77.235598,
+      28.635111
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S396",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239867,
+      28.631842
+     ],
+     [
+      77.239706,
+      28.633414
+     ],
+     [
+      77.239776,
+      28.634986
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S397",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243655,
+      28.631742
+     ],
+     [
+      77.243701,
+      28.633314
+     ],
+     [
+      77.243618,
+      28.634886
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S398",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.248065,
+      28.631811
+     ],
+     [
+      77.248212,
+      28.633383
+     ],
+     [
+      77.248146,
+      28.634955
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S399",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252033,
+      28.631777
+     ],
+     [
+      77.251924,
+      28.633349
+     ],
+     [
+      77.252044,
+      28.634921
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S400",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256085,
+      28.631795
+     ],
+     [
+      77.255984,
+      28.633367
+     ],
+     [
+      77.256086,
+      28.634939
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S401",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157694,
+      28.635618
+     ],
+     [
+      77.159485,
+      28.635692
+     ],
+     [
+      77.161276,
+      28.635647
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S402",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.162069,
+      28.635497
+     ],
+     [
+      77.16386,
+      28.635591
+     ],
+     [
+      77.16565,
+      28.635509
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S403",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.165836,
+      28.63529
+     ],
+     [
+      77.167627,
+      28.635323
+     ],
+     [
+      77.169417,
+      28.635315
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S404",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170224,
+      28.635514
+     ],
+     [
+      77.172015,
+      28.635544
+     ],
+     [
+      77.173806,
+      28.635499
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S405",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.17426,
+      28.635459
+     ],
+     [
+      77.176051,
+      28.635563
+     ],
+     [
+      77.177842,
+      28.635421
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S406",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178426,
+      28.635453
+     ],
+     [
+      77.180217,
+      28.635415
+     ],
+     [
+      77.182008,
+      28.635487
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S407",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182214,
+      28.635306
+     ],
+     [
+      77.184005,
+      28.635296
+     ],
+     [
+      77.185796,
+      28.635295
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S408",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186531,
+      28.635353
+     ],
+     [
+      77.188322,
+      28.635395
+     ],
+     [
+      77.190113,
+      28.635319
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S409",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190728,
+      28.635544
+     ],
+     [
+      77.192519,
+      28.635487
+     ],
+     [
+      77.19431,
+      28.635629
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S410",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194699,
+      28.635413
+     ],
+     [
+      77.19649,
+      28.635388
+     ],
+     [
+      77.198281,
+      28.63538
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S411",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198664,
+      28.635376
+     ],
+     [
+      77.200455,
+      28.635283
+     ],
+     [
+      77.202245,
+      28.635303
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S412",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202907,
+      28.635418
+     ],
+     [
+      77.204698,
+      28.635494
+     ],
+     [
+      77.206489,
+      28.635373
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S413",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206883,
+      28.635337
+     ],
+     [
+      77.208674,
+      28.635294
+     ],
+     [
+      77.210464,
+      28.635351
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S414",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211046,
+      28.635554
+     ],
+     [
+      77.212837,
+      28.635555
+     ],
+     [
+      77.214627,
+      28.635557
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S415",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.214945,
+      28.635391
+     ],
+     [
+      77.216735,
+      28.635432
+     ],
+     [
+      77.218526,
+      28.635471
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S416",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219116,
+      28.635627
+     ],
+     [
+      77.220907,
+      28.635493
+     ],
+     [
+      77.222698,
+      28.635601
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S417",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223483,
+      28.635458
+     ],
+     [
+      77.225273,
+      28.635464
+     ],
+     [
+      77.227064,
+      28.635485
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S418",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227561,
+      28.635473
+     ],
+     [
+      77.229352,
+      28.63557
+     ],
+     [
+      77.231143,
+      28.63546
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S419",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23162,
+      28.635541
+     ],
+     [
+      77.233411,
+      28.635502
+     ],
+     [
+      77.235202,
+      28.635517
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S420",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235481,
+      28.635485
+     ],
+     [
+      77.237271,
+      28.635375
+     ],
+     [
+      77.239062,
+      28.635494
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S421",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239807,
+      28.635461
+     ],
+     [
+      77.241598,
+      28.635573
+     ],
+     [
+      77.243388,
+      28.635421
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S422",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243636,
+      28.635524
+     ],
+     [
+      77.245427,
+      28.635538
+     ],
+     [
+      77.247217,
+      28.63561
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S423",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247819,
+      28.635565
+     ],
+     [
+      77.24961,
+      28.635674
+     ],
+     [
+      77.251401,
+      28.635644
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S424",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.251982,
+      28.635351
+     ],
+     [
+      77.253773,
+      28.635229
+     ],
+     [
+      77.255563,
+      28.635351
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S425",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256003,
+      28.635329
+     ],
+     [
+      77.257794,
+      28.635315
+     ],
+     [
+      77.259584,
+      28.635324
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S426",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157842,
+      28.639091
+     ],
+     [
+      77.157859,
+      28.640663
+     ],
+     [
+      77.157807,
+      28.642235
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S427",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.16213,
+      28.638931
+     ],
+     [
+      77.162092,
+      28.640503
+     ],
+     [
+      77.162179,
+      28.642076
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S428",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166156,
+      28.638994
+     ],
+     [
+      77.166224,
+      28.640566
+     ],
+     [
+      77.166163,
+      28.642138
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S429",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170244,
+      28.638981
+     ],
+     [
+      77.170284,
+      28.640553
+     ],
+     [
+      77.170217,
+      28.642125
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S430",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174242,
+      28.639225
+     ],
+     [
+      77.174342,
+      28.640797
+     ],
+     [
+      77.174303,
+      28.642369
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S431",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178108,
+      28.63912
+     ],
+     [
+      77.178248,
+      28.640692
+     ],
+     [
+      77.178102,
+      28.642264
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S432",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182508,
+      28.639154
+     ],
+     [
+      77.182583,
+      28.640726
+     ],
+     [
+      77.182523,
+      28.642298
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S433",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186353,
+      28.639083
+     ],
+     [
+      77.186403,
+      28.640655
+     ],
+     [
+      77.186379,
+      28.642227
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S434",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190437,
+      28.639175
+     ],
+     [
+      77.190311,
+      28.640747
+     ],
+     [
+      77.190474,
+      28.642319
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S435",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194514,
+      28.639214
+     ],
+     [
+      77.194408,
+      28.640786
+     ],
+     [
+      77.194416,
+      28.642358
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S436",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198845,
+      28.638927
+     ],
+     [
+      77.19892,
+      28.6405
+     ],
+     [
+      77.198827,
+      28.642072
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S437",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.203013,
+      28.639204
+     ],
+     [
+      77.202903,
+      28.640776
+     ],
+     [
+      77.203061,
+      28.642348
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S438",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206834,
+      28.638923
+     ],
+     [
+      77.206866,
+      28.640495
+     ],
+     [
+      77.206798,
+      28.642067
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S439",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21097,
+      28.639062
+     ],
+     [
+      77.211063,
+      28.640634
+     ],
+     [
+      77.210903,
+      28.642206
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S440",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21508,
+      28.638996
+     ],
+     [
+      77.215176,
+      28.640568
+     ],
+     [
+      77.215136,
+      28.64214
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S441",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219312,
+      28.639104
+     ],
+     [
+      77.219229,
+      28.640676
+     ],
+     [
+      77.219335,
+      28.642248
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S442",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.22335,
+      28.638962
+     ],
+     [
+      77.223467,
+      28.640534
+     ],
+     [
+      77.223294,
+      28.642106
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S443",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227333,
+      28.63898
+     ],
+     [
+      77.227366,
+      28.640552
+     ],
+     [
+      77.227273,
+      28.642124
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S444",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.23145,
+      28.638987
+     ],
+     [
+      77.231586,
+      28.640559
+     ],
+     [
+      77.231539,
+      28.642131
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S445",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235451,
+      28.638971
+     ],
+     [
+      77.235432,
+      28.640543
+     ],
+     [
+      77.235487,
+      28.642115
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S446",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239829,
+      28.639225
+     ],
+     [
+      77.239969,
+      28.640797
+     ],
+     [
+      77.239922,
+      28.642369
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S447",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243705,
+      28.638977
+     ],
+     [
+      77.24368,
+      28.640549
+     ],
+     [
+      77.243749,
+      28.642122
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S448",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.247785,
+      28.639032
+     ],
+     [
+      77.247692,
+      28.640604
+     ],
+     [
+      77.247781,
+      28.642176
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S449",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252155,
+      28.639067
+     ],
+     [
+      77.252064,
+      28.640639
+     ],
+     [
+      77.252196,
+      28.642211
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S450",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256107,
+      28.639094
+     ],
+     [
+      77.256133,
+      28.640666
+     ],
+     [
+      77.256054,
+      28.642238
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S451",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.157892,
+      28.642657
+     ],
+     [
+      77.159683,
+      28.642594
+     ],
+     [
+      77.161474,
+      28.642577
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S452",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.161765,
+      28.642724
+     ],
+     [
+      77.163556,
+      28.642615
+     ],
+     [
+      77.165347,
+      28.642773
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S453",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166198,
+      28.642664
+     ],
+     [
+      77.167988,
+      28.642773
+     ],
+     [
+      77.169779,
+      28.642647
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S454",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170106,
+      28.642782
+     ],
+     [
+      77.171897,
+      28.64288
+     ],
+     [
+      77.173687,
+      28.642728
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S455",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174268,
+      28.642582
+     ],
+     [
+      77.176059,
+      28.642508
+     ],
+     [
+      77.177849,
+      28.642655
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S456",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178316,
+      28.642673
+     ],
+     [
+      77.180106,
+      28.64281
+     ],
+     [
+      77.181897,
+      28.642713
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S457",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182261,
+      28.642794
+     ],
+     [
+      77.184052,
+      28.642741
+     ],
+     [
+      77.185843,
+      28.642863
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S458",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186691,
+      28.642797
+     ],
+     [
+      77.188482,
+      28.642786
+     ],
+     [
+      77.190273,
+      28.642778
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S459",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.19077,
+      28.642803
+     ],
+     [
+      77.192561,
+      28.642943
+     ],
+     [
+      77.194351,
+      28.642879
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S460",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194702,
+      28.64247
+     ],
+     [
+      77.196493,
+      28.642565
+     ],
+     [
+      77.198283,
+      28.642399
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S461",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198967,
+      28.642569
+     ],
+     [
+      77.200758,
+      28.642571
+     ],
+     [
+      77.202549,
+      28.642576
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S462",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.203004,
+      28.642804
+     ],
+     [
+      77.204795,
+      28.642718
+     ],
+     [
+      77.206585,
+      28.642798
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S463",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.206815,
+      28.642507
+     ],
+     [
+      77.208606,
+      28.642438
+     ],
+     [
+      77.210397,
+      28.642499
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S464",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211143,
+      28.642533
+     ],
+     [
+      77.212934,
+      28.642578
+     ],
+     [
+      77.214725,
+      28.642585
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S465",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215007,
+      28.642738
+     ],
+     [
+      77.216798,
+      28.642877
+     ],
+     [
+      77.218588,
+      28.642802
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S466",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.219239,
+      28.642763
+     ],
+     [
+      77.22103,
+      28.642772
+     ],
+     [
+      77.222821,
+      28.642689
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S467",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223179,
+      28.642533
+     ],
+     [
+      77.22497,
+      28.642449
+     ],
+     [
+      77.22676,
+      28.642501
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S468",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227311,
+      28.64256
+     ],
+     [
+      77.229102,
+      28.642705
+     ],
+     [
+      77.230892,
+      28.642606
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S469",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231604,
+      28.642575
+     ],
+     [
+      77.233394,
+      28.642572
+     ],
+     [
+      77.235185,
+      28.642487
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S470",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235426,
+      28.642715
+     ],
+     [
+      77.237217,
+      28.642629
+     ],
+     [
+      77.239008,
+      28.642647
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S471",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.2397,
+      28.642612
+     ],
+     [
+      77.24149,
+      28.642702
+     ],
+     [
+      77.243281,
+      28.642683
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S472",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.243635,
+      28.642578
+     ],
+     [
+      77.245426,
+      28.64256
+     ],
+     [
+      77.247217,
+      28.642653
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S473",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.24777,
+      28.642687
+     ],
+     [
+      77.249561,
+      28.642561
+     ],
+     [
+      77.251352,
+      28.642621
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S474",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252021,
+      28.642735
+     ],
+     [
+      77.253812,
+      28.642741
+     ],
+     [
+      77.255603,
+      28.64272
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S475",
+    "direction": "EW"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256087,
+      28.642635
+     ],
+     [
+      77.257877,
+      28.642574
+     ],
+     [
+      77.259668,
+      28.642665
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S476",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.15794,
+      28.646148
+     ],
+     [
+      77.15785,
+      28.647721
+     ],
+     [
+      77.158016,
+      28.649293
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S477",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.162012,
+      28.64622
+     ],
+     [
+      77.161989,
+      28.647792
+     ],
+     [
+      77.161926,
+      28.649364
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S478",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.166041,
+      28.646082
+     ],
+     [
+      77.166064,
+      28.647654
+     ],
+     [
+      77.166043,
+      28.649226
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S479",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.170045,
+      28.646113
+     ],
+     [
+      77.169929,
+      28.647685
+     ],
+     [
+      77.170049,
+      28.649257
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S480",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.174242,
+      28.646133
+     ],
+     [
+      77.174204,
+      28.647705
+     ],
+     [
+      77.174159,
+      28.649277
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S481",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.178282,
+      28.64635
+     ],
+     [
+      77.17827,
+      28.647922
+     ],
+     [
+      77.178285,
+      28.649494
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S482",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.182379,
+      28.64608
+     ],
+     [
+      77.182479,
+      28.647652
+     ],
+     [
+      77.182442,
+      28.649224
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S483",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.186617,
+      28.646202
+     ],
+     [
+      77.186666,
+      28.647774
+     ],
+     [
+      77.186667,
+      28.649346
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S484",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.190517,
+      28.646076
+     ],
+     [
+      77.190624,
+      28.647648
+     ],
+     [
+      77.190428,
+      28.64922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S485",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.194498,
+      28.646395
+     ],
+     [
+      77.194398,
+      28.647967
+     ],
+     [
+      77.194586,
+      28.649539
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S486",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.198877,
+      28.646206
+     ],
+     [
+      77.199051,
+      28.647779
+     ],
+     [
+      77.198932,
+      28.649351
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S487",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.202828,
+      28.646292
+     ],
+     [
+      77.202842,
+      28.647864
+     ],
+     [
+      77.202929,
+      28.649436
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S488",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.20712,
+      28.646372
+     ],
+     [
+      77.207163,
+      28.647944
+     ],
+     [
+      77.207094,
+      28.649516
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S489",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.211063,
+      28.646297
+     ],
+     [
+      77.211032,
+      28.647869
+     ],
+     [
+      77.211094,
+      28.649441
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S490",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.215155,
+      28.646124
+     ],
+     [
+      77.215228,
+      28.647696
+     ],
+     [
+      77.215161,
+      28.649268
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S491",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.21903,
+      28.64614
+     ],
+     [
+      77.218919,
+      28.647712
+     ],
+     [
+      77.218932,
+      28.649284
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S492",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.223344,
+      28.646302
+     ],
+     [
+      77.223447,
+      28.647874
+     ],
+     [
+      77.223351,
+      28.649446
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S493",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.227356,
+      28.646148
+     ],
+     [
+      77.227468,
+      28.647721
+     ],
+     [
+      77.22731,
+      28.649293
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S494",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.231354,
+      28.64632
+     ],
+     [
+      77.231361,
+      28.647892
+     ],
+     [
+      77.231417,
+      28.649464
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S495",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.235763,
+      28.646335
+     ],
+     [
+      77.235623,
+      28.647907
+     ],
+     [
+      77.235663,
+      28.649479
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S496",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.239508,
+      28.646096
+     ],
+     [
+      77.23958,
+      28.647668
+     ],
+     [
+      77.239528,
+      28.64924
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S497",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.24389,
+      28.646077
+     ],
+     [
+      77.243799,
+      28.647649
+     ],
+     [
+      77.24387,
+      28.649221
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S498",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.248034,
+      28.646138
+     ],
+     [
+      77.24799,
+      28.64771
+     ],
+     [
+      77.247943,
+      28.649282
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S499",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.252107,
+      28.646163
+     ],
+     [
+      77.252075,
+      28.647736
+     ],
+     [
+      77.252155,
+      28.649308
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "segment_id": "S500",
+    "direction": "NS"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.256142,
+      28.646274
+     ],
+     [
+      77.256063,
+      28.647846
+     ],
+     [
+      77.256105,
+      28.649418
+     ]
+    ]
+   }
+  }
+ ]
+}

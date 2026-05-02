@@ -1,0 +1,271 @@
+{
+  "xgboost": {
+    "accuracy": 0.990399,
+    "macro_f1": 0.990263,
+    "per_class": {
+      "Free-flow": {
+        "precision": 0.9928,
+        "recall": 0.9953,
+        "f1_score": 0.994,
+        "support": 5948
+      },
+      "Moderate": {
+        "precision": 0.9906,
+        "recall": 0.9872,
+        "f1_score": 0.9889,
+        "support": 5540
+      },
+      "Heavy": {
+        "precision": 0.9881,
+        "recall": 0.9869,
+        "f1_score": 0.9875,
+        "support": 4875
+      },
+      "Gridlock": {
+        "precision": 0.9893,
+        "recall": 0.992,
+        "f1_score": 0.9907,
+        "support": 3740
+      }
+    },
+    "confusion_matrix": [
+      [
+        5920,
+        28,
+        0,
+        0
+      ],
+      [
+        43,
+        5469,
+        28,
+        0
+      ],
+      [
+        0,
+        24,
+        4811,
+        40
+      ],
+      [
+        0,
+        0,
+        30,
+        3710
+      ]
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.9952925353059852,
+        0.004707464694014795,
+        0.0,
+        0.0
+      ],
+      [
+        0.00776173285198556,
+        0.9871841155234657,
+        0.005054151624548736,
+        0.0
+      ],
+      [
+        0.0,
+        0.004923076923076923,
+        0.9868717948717949,
+        0.008205128205128205
+      ],
+      [
+        0.0,
+        0.0,
+        0.008021390374331552,
+        0.9919786096256684
+      ]
+    ],
+    "training_time": 4.07,
+    "inference_time": 0.0015,
+    "model_size": 0.4,
+    "best_params": {
+      "n_estimators": 651,
+      "max_depth": 9,
+      "learning_rate": 0.1227641164096036,
+      "subsample": 0.7452612742352052,
+      "colsample_bytree": 0.8669559554396675,
+      "min_child_weight": 5,
+      "gamma": 3.801718220435149,
+      "reg_alpha": 2.969623804259469e-06,
+      "reg_lambda": 1.4031929430389585e-05
+    },
+    "auc_scores": {
+      "Free-flow": 0.9975,
+      "Moderate": 0.9935,
+      "Heavy": 0.9942,
+      "Gridlock": 0.9975
+    },
+    "feature_importances": [
+      {
+        "feature": "heading_deg",
+        "importance": 0.146479
+      },
+      {
+        "feature": "congestion_pressure",
+        "importance": 0.1082
+      },
+      {
+        "feature": "network_health_score",
+        "importance": 0.100981
+      },
+      {
+        "feature": "channel_busy_ratio_pct",
+        "importance": 0.097234
+      },
+      {
+        "feature": "speed_drop_ratio",
+        "importance": 0.08978
+      },
+      {
+        "feature": "avg_speed_kmph",
+        "importance": 0.063449
+      },
+      {
+        "feature": "throughput_per_queued_vehicle",
+        "importance": 0.059745
+      },
+      {
+        "feature": "flow_veh_per_hr",
+        "importance": 0.052802
+      },
+      {
+        "feature": "speed_density_ratio",
+        "importance": 0.045435
+      },
+      {
+        "feature": "avg_comm_delay_ms",
+        "importance": 0.037943
+      },
+      {
+        "feature": "day_of_week",
+        "importance": 0.037089
+      },
+      {
+        "feature": "density_veh_per_km",
+        "importance": 0.036917
+      },
+      {
+        "feature": "wireless_congestion_intensity",
+        "importance": 0.025237
+      },
+      {
+        "feature": "queue_length_veh",
+        "importance": 0.021523
+      },
+      {
+        "feature": "packet_loss_pct",
+        "importance": 0.021492
+      },
+      {
+        "feature": "weather_factor",
+        "importance": 0.013598
+      },
+      {
+        "feature": "acceleration_directionality",
+        "importance": 0.010462
+      },
+      {
+        "feature": "avg_accel_ms2",
+        "importance": 0.010351
+      },
+      {
+        "feature": "incident_num",
+        "importance": 0.007738
+      },
+      {
+        "feature": "visibility_km",
+        "importance": 0.004333
+      }
+    ]
+  },
+  "lightgbm": {
+    "accuracy": 0.990399,
+    "macro_f1": 0.990263,
+    "per_class": {
+      "Free-flow": {
+        "precision": 0.9928,
+        "recall": 0.9953,
+        "f1_score": 0.994,
+        "support": 5948
+      },
+      "Moderate": {
+        "precision": 0.9906,
+        "recall": 0.9872,
+        "f1_score": 0.9889,
+        "support": 5540
+      },
+      "Heavy": {
+        "precision": 0.9881,
+        "recall": 0.9869,
+        "f1_score": 0.9875,
+        "support": 4875
+      },
+      "Gridlock": {
+        "precision": 0.9893,
+        "recall": 0.992,
+        "f1_score": 0.9907,
+        "support": 3740
+      }
+    },
+    "confusion_matrix": [
+      [
+        5920,
+        28,
+        0,
+        0
+      ],
+      [
+        43,
+        5469,
+        28,
+        0
+      ],
+      [
+        0,
+        24,
+        4811,
+        40
+      ],
+      [
+        0,
+        0,
+        30,
+        3710
+      ]
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.9952925353059852,
+        0.004707464694014795,
+        0.0,
+        0.0
+      ],
+      [
+        0.00776173285198556,
+        0.9871841155234657,
+        0.005054151624548736,
+        0.0
+      ],
+      [
+        0.0,
+        0.004923076923076923,
+        0.9868717948717949,
+        0.008205128205128205
+      ],
+      [
+        0.0,
+        0.0,
+        0.008021390374331552,
+        0.9919786096256684
+      ]
+    ],
+    "training_time": 3.17,
+    "inference_time": 0.0078,
+    "model_size": 2.72
+  }
+}

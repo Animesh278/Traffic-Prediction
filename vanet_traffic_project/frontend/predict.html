@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VANET Traffic — Route Prediction & ETA like Google Maps">
+    <title>Route Planner — VANET Traffic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+    <style>
+        .map-layout { display:grid; grid-template-columns:1fr 400px; gap:0; height:calc(100vh - 68px); min-height:600px; }
+        @media(max-width:1024px){ .map-layout{grid-template-columns:1fr; height:auto;} }
+        .map-container { position:relative; min-height:500px; }
+        #trafficMap { height:100%; width:100%; background:#0f172a; }
+
+        /* Right panel */
+        .route-panel { background:var(--surface); border-left:1px solid var(--border); display:flex; flex-direction:column; overflow-y:auto; }
+        .panel-section { padding:16px 20px; border-bottom:1px solid var(--border); }
+        .panel-section:last-child { border-bottom:none; }
+        .panel-title { font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); margin-bottom:12px; }
+
+        /* Route inputs (Google Maps style) */
+        .route-inputs { display:flex; flex-direction:column; gap:0; position:relative; }
+        .route-input-row { display:flex; align-items:center; gap:10px; }
+        .route-dot { width:12px; height:12px; border-radius:50%; flex-shrink:0; }
+        .route-dot.start { background:#10b981; box-shadow:0 0 8px rgba(16,185,129,0.4); }
+        .route-dot.end { background:#ef4444; box-shadow:0 0 8px rgba(239,68,68,0.4); }
+        .route-line { width:2px; height:20px; background:var(--border); margin-left:5px; }
+        .route-inputs .form-control { flex:1; padding:10px 14px; font-size:0.95rem; }
+
+        /* ETA Hero */
+        .eta-hero { text-align:center; padding:20px 16px; }
+        .eta-time { font-size:2.8rem; font-weight:900; color:var(--text-primary); line-height:1; }
+        .eta-subtitle { color:var(--text-secondary); font-size:0.9rem; margin-top:6px; }
+        .eta-stats { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-top:16px; }
+        .eta-stat { text-align:center; padding:10px 4px; background:var(--surface-lighter); border-radius:8px; }
+        .eta-stat .val { font-size:1.1rem; font-weight:700; }
+        .eta-stat .lbl { font-size:0.7rem; color:var(--text-muted); margin-top:2px; }
+
+        /* Traffic bar */
+        .traffic-bar { display:flex; height:10px; border-radius:5px; overflow:hidden; margin:12px 0; }
+        .traffic-bar-seg { transition:width 0.5s ease; }
+
+        /* Segment list */
+        .seg-list { max-height:200px; overflow-y:auto; }
+        .seg-item { display:flex; align-items:center; gap:10px; padding:6px 0; border-bottom:1px solid rgba(255,255,255,0.04); font-size:0.82rem; }
+        .seg-item:last-child { border-bottom:none; }
+        .seg-color { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+        .seg-item .sid { font-weight:600; width:42px; }
+        .seg-item .speed { color:var(--text-secondary); margin-left:auto; }
+
+        /* Traffic summary card */
+        .traffic-summary { padding:12px 16px; border-radius:10px; line-height:1.6; font-size:0.9rem; }
+
+        /* Map legend */
+        .map-legend { position:absolute; bottom:20px; left:20px; z-index:1000; background:rgba(15,23,42,0.92); backdrop-filter:blur(12px); border:1px solid var(--border); border-radius:10px; padding:10px 14px; font-size:0.78rem; }
+        .map-legend h4 { margin-bottom:6px; font-size:0.8rem; }
+        .legend-item { display:flex; align-items:center; gap:6px; margin-bottom:3px; color:var(--text-secondary); }
+        .legend-dot { width:12px; height:4px; border-radius:2px; }
+
+        /* Leaflet popup */
+        .leaflet-popup-content-wrapper { background:rgba(15,23,42,0.95)!important; color:var(--text-primary)!important; border:1px solid var(--border)!important; border-radius:10px!important; box-shadow:0 8px 32px rgba(0,0,0,0.5)!important; }
+        .leaflet-popup-tip { background:rgba(15,23,42,0.95)!important; }
+        .leaflet-popup-content { font-family:'Inter',sans-serif!important; font-size:0.85rem!important; }
+
+        /* Swap button */
+        .swap-btn { background:none; border:1px solid var(--border); color:var(--text-secondary); border-radius:6px; padding:4px 8px; cursor:pointer; font-size:0.75rem; position:absolute; right:8px; top:50%; transform:translateY(-50%); }
+        .swap-btn:hover { background:var(--surface-lighter); color:var(--text-primary); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand"><span class="icon">&#128678;</span><span>VANET Traffic AI</span></a>
+            <button class="nav-toggle" id="navToggle">&#9776;</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="predict.html" class="active">Route Planner</a></li>
+                <li><a href="analysis.html">Analysis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="loading-overlay" id="loadingOverlay"><div class="spinner spinner-lg"></div><p id="loadingText">Loading...</p></div>
+
+    <div class="map-layout">
+        <!-- LEFT: Map -->
+        <div class="map-container">
+            <div id="trafficMap"></div>
+            <div class="map-legend">
+                <h4>Traffic</h4>
+                <div class="legend-item"><div class="legend-dot" style="background:#10b981"></div>Free-flow</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#f59e0b"></div>Moderate</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#f97316"></div>Heavy</div>
+                <div class="legend-item"><div class="legend-dot" style="background:#ef4444"></div>Gridlock</div>
+            </div>
+        </div>
+
+        <!-- RIGHT: Route Panel -->
+        <div class="route-panel">
+            <!-- Route Input -->
+            <div class="panel-section">
+                <div class="panel-title">Plan Your Route</div>
+                <div class="route-inputs" style="position:relative;">
+                    <div class="route-input-row">
+                        <div class="route-dot start"></div>
+                        <select class="form-control" id="inputStart"></select>
+                    </div>
+                    <div class="route-line"></div>
+                    <div class="route-input-row">
+                        <div class="route-dot end"></div>
+                        <select class="form-control" id="inputEnd"></select>
+                    </div>
+                    <button class="swap-btn" id="swapBtn" title="Swap start and end">&#8645;</button>
+                </div>
+                <div style="margin-top:12px;">
+                    <label class="form-label" style="font-size:0.8rem;">Departure Time</label>
+                    <input type="datetime-local" class="form-control" id="inputTime" style="font-size:0.9rem;">
+                </div>
+                <button class="btn btn-primary btn-lg" style="width:100%;margin-top:14px;" id="btnRoute">
+                    &#128663; Get Route & ETA
+                </button>
+            </div>
+
+            <!-- Results (hidden initially) -->
+            <div id="resultPanel" style="display:none;">
+                <!-- ETA Hero -->
+                <div class="panel-section eta-hero" id="etaHero">
+                    <div class="eta-time" id="etaTime">--</div>
+                    <div class="eta-subtitle" id="etaSubtitle">--</div>
+                    <div class="eta-stats">
+                        <div class="eta-stat"><div class="val" id="etaDist">--</div><div class="lbl">Distance</div></div>
+                        <div class="eta-stat"><div class="val" id="etaSpeed">--</div><div class="lbl">Avg Speed</div></div>
+                        <div class="eta-stat"><div class="val" id="etaSegs">--</div><div class="lbl">Segments</div></div>
+                    </div>
+                </div>
+
+                <!-- Traffic Summary -->
+                <div class="panel-section">
+                    <div class="panel-title">Traffic Conditions</div>
+                    <div class="traffic-summary" id="trafficSummary" style="background:rgba(99,102,241,0.1);border:1px solid rgba(99,102,241,0.2);">--</div>
+                    <div class="traffic-bar" id="trafficBar"></div>
+                    <div style="display:flex;justify-content:space-between;font-size:0.72rem;color:var(--text-muted);">
+                        <span id="barLegend"></span>
+                    </div>
+                </div>
+
+                <!-- Congestion Breakdown -->
+                <div class="panel-section">
+                    <div class="panel-title">Congestion Breakdown</div>
+                    <div id="congestionBreakdown"></div>
+                </div>
+
+                <!-- Segment-by-segment list -->
+                <div class="panel-section">
+                    <div class="panel-title">Route Details (Segment by Segment)</div>
+                    <div class="seg-list" id="segList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+    let map, allSegmentLayers = {}, routeLayers = [], liveData = {};
+    const COLORS = {'Free-flow':'#10b981','Moderate':'#f59e0b','Heavy':'#f97316','Gridlock':'#ef4444'};
+
+    document.addEventListener('DOMContentLoaded', async () => {
+        showLoad('Connecting...');
+        await API.init();
+        initMap();
+        showLoad('Loading road network...');
+        await loadLiveStatus();
+        populateDropdowns();
+        setDefaultTime();
+        hideLoad();
+
+        document.getElementById('btnRoute').addEventListener('click', handleRoute);
+        document.getElementById('swapBtn').addEventListener('click', () => {
+            const s = document.getElementById('inputStart');
+            const e = document.getElementById('inputEnd');
+            const tmp = s.value; s.value = e.value; e.value = tmp;
+        });
+    });
+
+    function initMap() {
+        map = L.map('trafficMap', { center:[28.6139,77.209], zoom:13, attributionControl:false });
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { maxZoom:19, subdomains:'abcd' }).addTo(map);
+    }
+
+    async function loadLiveStatus() {
+        const res = await API.getLiveStatus();
+        if (!res?.data?.segments) return;
+        res.data.segments.forEach(seg => {
+            liveData[seg.segment_id] = seg;
+            const coords = seg.coordinates.map(c => [c[1],c[0]]);
+            if (coords.length < 2) return;
+            const poly = L.polyline(coords, { color:seg.color||'#334155', weight:3, opacity:0.5 }).addTo(map);
+            poly.bindPopup(`<b>${seg.segment_id}</b><br>${seg.current_congestion} | ${seg.avg_speed?.toFixed(0)} km/h`);
+            allSegmentLayers[seg.segment_id] = poly;
+        });
+        const all = res.data.segments.flatMap(s=>s.coordinates.map(c=>[c[1],c[0]]));
+        if (all.length) map.fitBounds(L.latLngBounds(all), {padding:[30,30]});
+    }
+
+    function populateDropdowns() {
+        const ids = Object.keys(liveData).sort();
+        const makeOpts = (segs) => segs.map(id => `<option value="${id}">${id}</option>`).join('');
+        document.getElementById('inputStart').innerHTML = makeOpts(ids);
+        document.getElementById('inputEnd').innerHTML = makeOpts(ids);
+        // Default: spread apart
+        if (ids.length > 10) {
+            document.getElementById('inputStart').value = ids[Math.floor(ids.length * 0.2)];
+            document.getElementById('inputEnd').value = ids[Math.floor(ids.length * 0.8)];
+        }
+    }
+
+    function setDefaultTime() {
+        const now = new Date();
+        now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+        document.getElementById('inputTime').value = now.toISOString().slice(0,16);
+    }
+
+    async function handleRoute() {
+        const start = document.getElementById('inputStart').value;
+        const end = document.getElementById('inputEnd').value;
+        const ts = document.getElementById('inputTime').value;
+        if (!start || !end || !ts) return;
+        if (start === end) { Utils.showToast('Start and end must be different','error'); return; }
+
+        showLoad('Calculating route & predicting traffic...');
+
+        try {
+            const res = await API.predictRoute(start, end, ts);
+            hideLoad();
+            if (res?.data) displayRoute(res.data);
+            else Utils.showToast('No route data returned','error');
+        } catch(e) { hideLoad(); Utils.showToast('Route failed: '+e.message,'error'); }
+    }
+
+    function displayRoute(data) {
+        document.getElementById('resultPanel').style.display = 'block';
+
+        // Clear old route
+        routeLayers.forEach(l => map.removeLayer(l));
+        routeLayers = [];
+
+        // Dim all segments
+        Object.values(allSegmentLayers).forEach(l => l.setStyle({opacity:0.15, weight:2}));
+
+        // Draw route segments with congestion colors
+        const routeCoords = [];
+        data.segments.forEach(seg => {
+            const coords = seg.coordinates.map(c => [c[1],c[0]]);
+            if (coords.length < 2) return;
+            routeCoords.push(...coords);
+            const rl = L.polyline(coords, { color:seg.color, weight:7, opacity:1, lineJoin:'round', lineCap:'round' }).addTo(map);
+            rl.bindPopup(`<b>${seg.segment_id}</b><br>${seg.congestion} | ${seg.speed_kmph} km/h<br>Time: ${seg.segment_time_s.toFixed(0)}s`);
+            routeLayers.push(rl);
+        });
+
+        // Start/end markers
+        if (data.segments.length) {
+            const first = data.segments[0], last = data.segments[data.segments.length-1];
+            const sm = L.circleMarker([first.center[1],first.center[0]], {radius:10,color:'#10b981',fillColor:'#10b981',fillOpacity:1,weight:2}).addTo(map).bindPopup(`<b>START</b><br>${first.segment_id}`);
+            const em = L.circleMarker([last.center[1],last.center[0]], {radius:10,color:'#ef4444',fillColor:'#ef4444',fillOpacity:1,weight:2}).addTo(map).bindPopup(`<b>END</b><br>${last.segment_id}`);
+            routeLayers.push(sm, em);
+        }
+
+        // Fit map to route
+        if (routeCoords.length) map.fitBounds(L.latLngBounds(routeCoords), {padding:[50,50]});
+
+        // ETA hero
+        document.getElementById('etaTime').textContent = data.eta_display;
+        const borderColor = COLORS[data.dominant_congestion] || '#6366f1';
+        document.getElementById('etaHero').style.borderTop = `3px solid ${borderColor}`;
+        document.getElementById('etaSubtitle').textContent = `${data.start} → ${data.end}`;
+        document.getElementById('etaDist').textContent = data.distance_km + ' km';
+        document.getElementById('etaSpeed').textContent = data.avg_speed_kmph + ' km/h';
+        document.getElementById('etaSegs').textContent = data.total_segments;
+
+        // Traffic summary
+        const summaryEl = document.getElementById('trafficSummary');
+        summaryEl.textContent = data.traffic_summary;
+        const summaryColors = {'Free-flow':'rgba(16,185,129,0.1)','Moderate':'rgba(245,158,11,0.1)','Heavy':'rgba(249,115,22,0.1)','Gridlock':'rgba(239,68,68,0.1)'};
+        const summaryBorders = {'Free-flow':'rgba(16,185,129,0.3)','Moderate':'rgba(245,158,11,0.3)','Heavy':'rgba(249,115,22,0.3)','Gridlock':'rgba(239,68,68,0.3)'};
+        summaryEl.style.background = summaryColors[data.dominant_congestion] || summaryColors['Moderate'];
+        summaryEl.style.borderColor = summaryBorders[data.dominant_congestion] || summaryBorders['Moderate'];
+
+        // Traffic bar
+        const total = data.total_segments;
+        const cb = data.congestion_breakdown;
+        const bar = document.getElementById('trafficBar');
+        bar.innerHTML = ['Free-flow','Moderate','Heavy','Gridlock'].map(label => {
+            const pct = ((cb[label]||0)/total*100);
+            return pct > 0 ? `<div class="traffic-bar-seg" style="width:${pct}%;background:${COLORS[label]}"></div>` : '';
+        }).join('');
+
+        const legend = document.getElementById('barLegend');
+        legend.innerHTML = ['Free-flow','Moderate','Heavy','Gridlock'].filter(l=>cb[l]>0).map(l=>
+            `<span style="color:${COLORS[l]}">${l}: ${cb[l]}</span>`
+        ).join(' &nbsp;|&nbsp; ');
+
+        // Congestion breakdown
+        const bd = document.getElementById('congestionBreakdown');
+        bd.innerHTML = ['Free-flow','Moderate','Heavy','Gridlock'].map(label => {
+            const count = cb[label]||0;
+            const pct = (count/total*100).toFixed(0);
+            return `<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
+                <div style="width:10px;height:10px;border-radius:50%;background:${COLORS[label]}"></div>
+                <span style="flex:1;font-size:0.85rem;">${label}</span>
+                <span style="font-weight:600;font-size:0.85rem;">${count} segments (${pct}%)</span>
+            </div>`;
+        }).join('');
+
+        // Segment list
+        const segList = document.getElementById('segList');
+        segList.innerHTML = data.segments.map((s,i) => `
+            <div class="seg-item">
+                <div class="seg-color" style="background:${s.color}"></div>
+                <div class="sid">${s.segment_id}</div>
+                <div style="color:${s.color};font-weight:600;font-size:0.8rem;">${s.congestion}</div>
+                <div class="speed">${s.speed_kmph} km/h</div>
+            </div>
+        `).join('');
+
+        document.getElementById('resultPanel').scrollIntoView({behavior:'smooth',block:'start'});
+    }
+
+    function showLoad(msg){ document.getElementById('loadingText').textContent=msg; document.getElementById('loadingOverlay').classList.add('active'); }
+    function hideLoad(){ document.getElementById('loadingOverlay').classList.remove('active'); }
+    </script>
+</body>
+</html>

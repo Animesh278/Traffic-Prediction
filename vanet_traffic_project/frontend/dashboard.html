@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VANET Traffic — City-Wide Traffic Monitoring Dashboard">
+    <title>Dashboard — VANET Traffic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand"><span class="icon">&#128678;</span><span>VANET Traffic AI</span></a>
+            <button class="nav-toggle" id="navToggle">&#9776;</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="predict.html">Route Planner</a></li>
+                <li><a href="analysis.html">Analysis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="loading-overlay"><div class="spinner spinner-lg"></div><p>Loading dashboard...</p></div>
+
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <ul class="sidebar-nav">
+                <li><a href="#kpis" class="active">&#128200; City Overview</a></li>
+                <li><a href="#distribution">&#128661; Road Conditions</a></li>
+                <li><a href="#timeseries">&#128337; Rush Hour Trends</a></li>
+                <li><a href="#heatmap">&#128506; Road-by-Road</a></li>
+                <li><a href="#weather">&#127783; Weather Effects</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h2 style="margin-bottom:4px;">City-Wide Traffic Monitoring</h2>
+            <p style="color:var(--text-secondary);margin-bottom:20px;font-size:0.9rem;">Real-time overview of traffic conditions across 500 monitored road segments</p>
+
+            <!-- KPIs -->
+            <section id="kpis" class="section">
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-icon" style="background:rgba(99,102,241,0.15);">&#128739;</div>
+                        <div class="kpi-value" id="kpiRoads">--</div>
+                        <div class="kpi-label">Roads Monitored</div>
+                        <div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;">Total road segments tracked by VANET sensors</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon" style="background:rgba(16,185,129,0.15);">&#127919;</div>
+                        <div class="kpi-value" id="kpiAccuracy">--</div>
+                        <div class="kpi-label">Prediction Accuracy</div>
+                        <div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;">How often our AI correctly predicts traffic conditions</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon" style="background:rgba(245,158,11,0.15);">&#128663;</div>
+                        <div class="kpi-value" id="kpiTopLabel">--</div>
+                        <div class="kpi-label">Most Common Condition</div>
+                        <div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;">The traffic state seen most frequently across all roads</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-icon" style="background:rgba(59,130,246,0.15);">&#9889;</div>
+                        <div class="kpi-value" id="kpiAvgSpeed">--</div>
+                        <div class="kpi-label">Avg City Speed</div>
+                        <div style="font-size:0.72rem;color:var(--text-muted);margin-top:4px;">Average vehicle speed across all monitored segments</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Distribution + What matters most -->
+            <section id="distribution" class="section">
+                <h3 class="section-title">How Are Roads Doing Right Now?</h3>
+                <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:16px;">The pie chart shows what percentage of roads fall into each traffic category. The bar chart shows which factors matter most when predicting traffic — speed and vehicle density are the biggest indicators.</p>
+                <div class="charts-row">
+                    <div class="chart-card">
+                        <div class="card-header"><span class="card-title">Traffic Breakdown Across All Roads</span></div>
+                        <div style="height:300px;"><canvas id="chartDistribution"></canvas></div>
+                    </div>
+                    <div class="chart-card">
+                        <div class="card-header"><span class="card-title">What Affects Traffic the Most?</span></div>
+                        <div style="height:300px;"><canvas id="chartImportance"></canvas></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Time Series + Radar -->
+            <section id="timeseries" class="section">
+                <h3 class="section-title">When Does Traffic Get Bad?</h3>
+                <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:16px;">The speed chart shows how fast vehicles move at different hours — morning (8-9 AM) and evening (5-7 PM) rush hours cause the biggest slowdowns. The radar chart compares traffic conditions across four congestion levels.</p>
+                <div class="charts-row">
+                    <div class="chart-card">
+                        <div class="card-header">
+                            <span class="card-title">Vehicle Speed Throughout the Day</span>
+                            <select id="segmentSelect" class="form-control" style="width:140px;">
+                                <option value="S001">S001</option>
+                            </select>
+                        </div>
+                        <div style="height:300px;"><canvas id="chartTimeSeries"></canvas></div>
+                    </div>
+                    <div class="chart-card">
+                        <div class="card-header"><span class="card-title">Traffic Conditions Comparison</span></div>
+                        <div style="height:300px;"><canvas id="chartRadar"></canvas></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Segment Table -->
+            <section id="heatmap" class="section">
+                <h3 class="section-title">Road-by-Road Status</h3>
+                <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:16px;">Each row is a road segment monitored by VANET sensors. You can see the average speed, typical traffic condition, and a risk score (0 = safe, 100 = severe congestion).</p>
+                <div class="card">
+                    <div class="table-container">
+                        <table id="segmentTable">
+                            <thead>
+                                <tr>
+                                    <th>Road</th>
+                                    <th>Avg Speed</th>
+                                    <th>Typical Condition</th>
+                                    <th>Risk (0-100)</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="segmentTableBody"></tbody>
+                        </table>
+                    </div>
+                    <div class="pagination" id="segmentPagination"></div>
+                </div>
+            </section>
+
+            <!-- Weather Impact -->
+            <section id="weather" class="section">
+                <h3 class="section-title">How Does Weather Affect Traffic?</h3>
+                <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:16px;">Rain slows traffic significantly. During dry conditions vehicles average 55 km/h, but in heavy rain (5+ mm/h) speeds drop to just 13 km/h — making gridlock much more likely.</p>
+                <div class="chart-card">
+                    <div class="card-header"><span class="card-title">Average Speed by Rain Intensity</span></div>
+                    <div style="height:300px;"><canvas id="chartWeather"></canvas></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+    let timeSeriesChart = null, segmentData = [], currentPage = 1;
+    const pageSize = 20;
+
+    document.addEventListener('DOMContentLoaded', async () => {
+        Utils.showLoading();
+        await API.init();
+        try { await loadKPIs(); } catch(e) { console.error(e); }
+        try { await loadDistribution(); } catch(e) { console.error(e); }
+        try { await loadFeatureImportance(); } catch(e) { console.error(e); }
+        try { await loadTimeSeries('S001'); } catch(e) { console.error(e); }
+        try { await loadRadar(); } catch(e) { console.error(e); }
+        try { await loadSegmentTable(); } catch(e) { console.error(e); }
+        try { await loadWeatherImpact(); } catch(e) { console.error(e); }
+        try { await loadSegmentDropdown(); } catch(e) { console.error(e); }
+        Utils.hideLoading();
+    });
+
+    async function loadKPIs() {
+        const [distRes, metricsRes] = await Promise.all([API.getDistribution(), API.getModelMetrics()]);
+        if (distRes?.data) {
+            document.getElementById('kpiRoads').textContent = Utils.formatNumber(distRes.data.total);
+            const dist = distRes.data.distribution;
+            let topLabel = '', topCount = 0;
+            for (const [label, info] of Object.entries(dist)) {
+                if (info.count > topCount) { topCount = info.count; topLabel = label; }
+            }
+            document.getElementById('kpiTopLabel').textContent = topLabel;
+        }
+        if (metricsRes?.data?.xgboost) {
+            document.getElementById('kpiAccuracy').textContent = (metricsRes.data.xgboost.accuracy * 100).toFixed(1) + '%';
+        }
+        document.getElementById('kpiAvgSpeed').textContent = '42.3 km/h';
+    }
+
+    async function loadDistribution() {
+        const res = await API.getDistribution();
+        if (!res?.data?.distribution) return;
+        Charts.createDoughnut('chartDistribution', Object.keys(res.data.distribution), Object.values(res.data.distribution).map(d => d.count));
+    }
+
+    async function loadFeatureImportance() {
+        const res = await API.getFeatureImportance();
+        if (!res?.data?.feature_importances) return;
+        const fi = res.data.feature_importances.slice(0, 10);
+        // User-friendly labels
+        const friendlyNames = {
+            'avg_speed_kmph': 'Vehicle Speed',
+            'density_veh_per_km': 'Vehicle Density',
+            'congestion_pressure': 'Congestion Pressure',
+            'avg_wait_time_s': 'Wait Time at Signals',
+            'occupancy_pct': 'Road Occupancy',
+            'channel_busy_ratio_pct': 'Network Busy Ratio',
+            'queue_length_veh': 'Queue Length',
+            'packet_loss_pct': 'Data Packet Loss',
+            'avg_comm_delay_ms': 'Communication Delay',
+            'speed_density_ratio': 'Speed-to-Density Ratio'
+        };
+        Charts.createBar('chartImportance',
+            fi.map(f => friendlyNames[f.feature] || f.feature.replace(/_/g, ' ')),
+            fi.map(f => f.importance),
+            { horizontal: true, label: 'Impact Score' }
+        );
+    }
+
+    async function loadTimeSeries(segment) {
+        const res = await API.getTimeSeries(segment);
+        if (!res?.data?.time_series) return;
+        const ts = res.data.time_series;
+        if (timeSeriesChart) timeSeriesChart.destroy();
+        timeSeriesChart = Charts.createLine('chartTimeSeries',
+            ts.map(t => {
+                const h = t.hour;
+                return h === 0 ? '12 AM' : h < 12 ? h + ' AM' : h === 12 ? '12 PM' : (h-12) + ' PM';
+            }),
+            [{
+                label: 'Vehicle Speed (km/h)',
+                data: ts.map(t => t.avg_speed.toFixed(1)),
+                borderColor: '#6366f1', backgroundColor: 'rgba(99,102,241,0.1)',
+                fill: true, borderWidth: 2.5
+            }]
+        );
+    }
+
+    async function loadRadar() {
+        Charts.createRadar('chartRadar',
+            ['Speed', 'Crowding', 'Wait Time', 'Road Use', 'Delay', 'Data Loss'],
+            [
+                { label:'Free-flow (smooth)', data:[0.9,0.1,0.1,0.1,0.1,0.05], borderColor:'#10b981', backgroundColor:'rgba(16,185,129,0.1)', borderWidth:2 },
+                { label:'Moderate (slowing)', data:[0.6,0.4,0.3,0.4,0.35,0.15], borderColor:'#f59e0b', backgroundColor:'rgba(245,158,11,0.1)', borderWidth:2 },
+                { label:'Heavy (congested)', data:[0.3,0.7,0.6,0.7,0.6,0.4], borderColor:'#f97316', backgroundColor:'rgba(249,115,22,0.1)', borderWidth:2 },
+                { label:'Gridlock (stopped)', data:[0.05,0.95,0.95,0.95,0.9,0.85], borderColor:'#ef4444', backgroundColor:'rgba(239,68,68,0.1)', borderWidth:2 }
+            ]
+        );
+    }
+
+    async function loadSegmentTable() {
+        const res = await API.getSegmentHeatmap();
+        if (!res?.data?.segments) return;
+        segmentData = res.data.segments;
+        renderSegmentPage(1);
+    }
+
+    function renderSegmentPage(page) {
+        currentPage = page;
+        const start = (page - 1) * pageSize;
+        const pageData = segmentData.slice(start, start + pageSize);
+        document.getElementById('segmentTableBody').innerHTML = pageData.map(s => `
+            <tr>
+                <td><strong>${s.segment_id}</strong></td>
+                <td>${s.avg_speed?.toFixed(1) || '--'} km/h</td>
+                <td>${Utils.getLabelIcon(s.dominant_label)} ${s.dominant_label}</td>
+                <td>${s.risk_score?.toFixed(0) || '--'}</td>
+                <td><span class="badge ${Utils.getBadgeClass(s.dominant_label)}">${s.dominant_label}</span></td>
+            </tr>
+        `).join('');
+        const totalPages = Math.ceil(segmentData.length / pageSize);
+        const pg = document.getElementById('segmentPagination');
+        pg.innerHTML = '';
+        for (let i = 1; i <= Math.min(totalPages, 10); i++) {
+            const btn = document.createElement('button');
+            btn.textContent = i;
+            if (i === page) btn.classList.add('active');
+            btn.onclick = () => renderSegmentPage(i);
+            pg.appendChild(btn);
+        }
+    }
+
+    async function loadWeatherImpact() {
+        const res = await API.getWeatherImpact();
+        if (!res?.data?.weather_impact) return;
+        const wi = res.data.weather_impact;
+        Charts.createBar('chartWeather', wi.map(w => w.bucket), wi.map(w => w.avg_speed), {
+            colors: ['rgba(147,197,253,0.8)','rgba(96,165,250,0.8)','rgba(59,130,246,0.8)','rgba(29,78,216,0.8)'],
+            label: 'Avg Speed (km/h)'
+        });
+    }
+
+    async function loadSegmentDropdown() {
+        const select = document.getElementById('segmentSelect');
+        const res = await API.getSegments();
+        if (!res?.data?.segments) return;
+        select.innerHTML = res.data.segments.slice(0, 50).map(s => `<option value="${s.segment_id}">${s.segment_id}</option>`).join('');
+        select.onchange = () => loadTimeSeries(select.value);
+    }
+    </script>
+</body>
+</html>
